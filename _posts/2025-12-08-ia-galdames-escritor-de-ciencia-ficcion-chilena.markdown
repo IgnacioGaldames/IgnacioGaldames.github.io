@@ -31,7 +31,9 @@ La lista de cuentos y novelas en las que he participado incluye:
 > Ficción Corta / mi sueño de una serpiente mítica (versión Axxioma) / El Axioma Revista
 > Ficción Corta / El Cosmos hecho carne / Espejo Humeante
 > Ficción Corta / los amaré en todos los tiempos / Revista Axxon
+{% comment %}
 > Ficción Corta - Antología / Nullaris / CyberTerror: AUSTRAL
+{% endcomment %}
 > Ficción Flash - Fanzine / El precio de cada despedida / Weird Review
 > Ficción Corta - Antología / Sintonizando el mañana / Anapoyesis
 

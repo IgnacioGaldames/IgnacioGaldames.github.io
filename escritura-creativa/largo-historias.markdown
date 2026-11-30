@@ -3,22 +3,33 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: page-sidebar-right
-title: Largo Historias
-subtitle: 
+title: Longitud de historias
+seo_description: "Guía práctica de longitudes para historias de ficción, con rangos de palabras desde la ficción flash y los cuentos hasta novelas cortas y novelas extensas."
+keywords: "longitud de historias, ficción flash, ficción corta, noveleta, novela corta"
+permalink: /escritura-creativa/largo-historias/
 ---
 
-El largo de las historias de ficción puede variar significativamente según el género, el público objetivo y el propósito de la narrativa. A continuación, se presentan algunas categorías comunes de longitud para las historias de ficción:
+## Rangos generales de ficción
+
+Estas categorías orientativas clasifican las historias según su extensión:
 
 | Categoría | Longitud en palabras |
 |-----------|----------------------|
-| Ficción flash | 100 - 1000 |
-| Ficción corta | menos de 7,500 palabras |
-| Noveletta | 7,500-17,500 palabras |
-| Novella | 17,500-40,000 palabras |
-| Novela | 40,000 palabras y más |
-| Novela demasiado corta | bajo 70,000 palabras |
-| Novela puede ser muy corta | 70,000 – 79,999 |
-| Novela totalmente cool | 80,000 – 89,999 |
-| Novela generalmente a salvo | 90,000 – 99,999 |
-| Novela puede ser muy larga | 100,000 – 109,999 |
-| Novela muy larga | 110,000 palabras y más |
+| Ficción flash | 100–1.000 |
+| Ficción corta | Menos de 7.500 |
+| Noveleta | 7.500–17.500 |
+| Novela corta | 17.500–40.000 |
+| Novela | 40.000 o más |
+
+## Rangos orientativos para novelas
+
+La siguiente escala distingue novelas por su extensión:
+
+| Categoría | Longitud en palabras |
+|-----------|----------------------|
+| Novela demasiado corta | Menos de 70.000 |
+| Novela posiblemente demasiado corta | 70.000–79.999 |
+| Novela de extensión ideal | 80.000–89.999 |
+| Novela de extensión generalmente segura | 90.000–99.999 |
+| Novela posiblemente demasiado larga | 100.000–109.999 |
+| Novela demasiado larga | 110.000 o más |

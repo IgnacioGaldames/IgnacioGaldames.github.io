@@ -1,0 +1,3 @@
+scripts:
+  - name: Iniciar sitio Jekyll
+    command: bundle exec jekyll serve --watch --incremental --port 4000 --config _config.yml,_config_dev.yml
