@@ -177,3 +177,17 @@ cursos:
     tipoItem: certificación
     urlItem: https://www.coursera.org/account/accomplishments/certificate/6TVMHGSXF8LN
     datosItem: 6TVMHGSXF8LN
+
+  - nombreItem: 'Teaching Writing Final Project'
+    institucionItem: Universidad Johns Hopkins
+    fechaItem: 2026-11-30
+    tipoItem: certificación
+    urlItem: https://www.coursera.org/account/accomplishments/certificate/5N0OUZK1JJMG
+    datosItem: 5N0OUZK1JJMG
+
+  - nombreItem: 'Teaching Writing'
+    institucionItem: Universidad Johns Hopkins
+    fechaItem: 2026-11-30
+    tipoItem: programa de especialización
+    urlItem: https://coursera.org/share/675d939f400b38c4aefa705fee8e2497
+    datosItem: 675d939f400b38c4aefa705fee8e2497
