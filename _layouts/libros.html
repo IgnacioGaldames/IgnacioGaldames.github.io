@@ -19,7 +19,7 @@ title: "Libros"
 				<div class="row">
 					<div class="col-md-6 col-lg-4 d-flex align-content-center flex-wrap">
 						<a href="{{ miLibro.url }}" class="">
-							<img src="{{ miLibro.portadaItem }}" class="card-img-top" alt="{{ miLibro.nombreItem}}" loading="lazy" width="400" height="600">
+							<img src="{{ miLibro.portadaItem }}" class="card-img-top libro-portada" alt="{{ miLibro.nombreItem}}" loading="lazy">
 						</a>
 						<div class="card-footer w-100">
 							{% assign book = miLibro %}
@@ -51,7 +51,7 @@ title: "Libros"
 				</div>
 				{% endif %}
 				<a href="{{ miLibro.url }}" class="">
-					<img src="{{ miLibro.portadaItem }}" class="card-img-top" alt="{{ miLibro.nombreItem}}" loading="lazy" width="400" height="600">
+					<img src="{{ miLibro.portadaItem }}" class="card-img-top libro-portada" alt="{{ miLibro.nombreItem}}" loading="lazy">
 				</a>
 				{% assign book = miLibro %}
 				{% include detallesItem.html %}
