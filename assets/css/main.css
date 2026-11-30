@@ -11916,6 +11916,12 @@ blockquote {
   border-radius: 0 !important;
 }
 
+.libro-portada {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 a, .btn, .nav-link, .dropdown-menu, .io-highlight {
   animation-timing-function: ease-in-out;
   transition: color 0.3s ease-in-out, background-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out, opacity 0.3s ease-in-out;
@@ -12182,5 +12188,3 @@ body {
   background: radial-gradient(circle at 50% 100%, rgb(255, 0, 125) 0%, rgb(125, 0, 62) 12.5%, rgb(33, 37, 41) 50%);
   transition: background-color 0.3s ease-in-out;
 }
-
-/*# sourceMappingURL=main.css.map */

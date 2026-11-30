@@ -83,3 +83,9 @@ blockquote {
   clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
   border-radius: 0 !important;
 }
+
+.libro-portada {
+  display: block;
+  width: 100%;
+  height: auto;
+}
