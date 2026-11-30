@@ -64,6 +64,7 @@ exclude:
   - webpack.config.js
   - package.json
   - package-lock.json
+  - assets/img/cyberterror_austral_23546_wugXI0ch.jpg
   # - assets/js
   - assets/scss
 

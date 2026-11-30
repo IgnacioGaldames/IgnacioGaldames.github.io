@@ -169,7 +169,9 @@ A lo largo de su carrera, ha sido un prolífico autor de relatos cortos. Entre s
 
 Además, su trabajo figura de manera sistemática en importantes catálogos y recopilaciones iberoamericanas de ciencia ficción:
 * *Neon Dreams and Nightmares* (Antología)
+{% comment %}
 * *CyberTerror: Austral* (Antología colectiva)
+{% endcomment %}
 * *Revista Axxón* (Publicación decana de la ciencia ficción en español)
 * *Neon Dystopia (Revista cyberpunk en inglés)
 * *Teoría Omicrón*
