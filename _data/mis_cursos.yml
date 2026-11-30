@@ -170,3 +170,10 @@ cursos:
     tipoItem: certificación
     urlItem: https://www.coursera.org/account/accomplishments/certificate/6C0NB5OQ87Q5
     datosItem: 6C0NB5OQ87Q5
+
+  - nombreItem: 'Teaching Writing: Responding, Revising and Assessing Student Writings'
+    institucionItem: Universidad Johns Hopkins
+    fechaItem: 2026-11-30
+    tipoItem: certificación
+    urlItem: https://www.coursera.org/account/accomplishments/certificate/6TVMHGSXF8LN
+    datosItem: 6TVMHGSXF8LN
