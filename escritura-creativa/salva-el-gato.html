@@ -1,166 +1,137 @@
 ---
+layout: default
+title: "Salva el gato: guía de estructura narrativa"
+seo_title: "Salva el gato: guía de estructura"
+seo_description: "Usa la guía Salva el gato de I.A. Galdames para planificar historias: combina estructura, desarrollo del personaje y herramientas de escritura creativa."
+keywords: "Salva el gato, estructura narrativa, escritura creativa, escritor chileno, I.A. Galdames"
+permalink: /escritura-creativa/salva-el-gato.html
 ads_enabled: true
 ads_type: multiplex
 ---
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Guía Maestra: Estructura Unificada</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&display=swap');
-        
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #fafaf9; /* stone-50 */
-            color: #1c1917; /* stone-900 */
-        }
-        h1, h2, h3, .serif {
-            font-family: 'Merriweather', serif;
-        }
-        
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar { width: 8px; height: 8px; }
-        ::-webkit-scrollbar-track { background: #f5f5f4; }
-        ::-webkit-scrollbar-thumb { background: #d6d3d1; border-radius: 4px; }
-        ::-webkit-scrollbar-thumb:hover { background: #a8a29e; }
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+<style>
+    .story-structure {
+        color: var(--bs-body-color);
+    }
+    .story-structure .bg-white,
+    .story-structure .bg-stone-50,
+    .story-structure .bg-gray-50,
+    .story-structure .bg-gray-100,
+    .story-structure .bg-stone-100,
+    .story-structure .bg-stone-200,
+    .story-structure .bg-slate-50 {
+        background-color: var(--bs-tertiary-bg) !important;
+    }
+    .story-structure [class*="text-stone-"],
+    .story-structure [class*="text-gray-"] {
+        color: var(--bs-body-color) !important;
+    }
+    .story-structure .nav-btn:not(.bg-stone-800):hover {
+        color: var(--bs-info) !important;
+        background-color: var(--bs-secondary-bg) !important;
+    }
+    .story-structure [class*="border-stone-"],
+    .story-structure [class*="border-gray-"] {
+        border-color: var(--bs-border-color) !important;
+    }
+    .story-structure .internal-engine-input {
+        background-color: var(--bs-body-bg);
+        border-color: var(--bs-border-color);
+        color: var(--bs-body-color);
+    }
+    .story-structure .lens-card:hover,
+    .story-structure .matrix-row:hover {
+        background-color: var(--bs-secondary-bg);
+    }
+    .story-structure .matrix-table th {
+        background-color: var(--bs-secondary-bg);
+        color: var(--bs-body-color);
+    }
+    .story-structure .matrix-table th,
+    .story-structure .matrix-table td {
+        border-color: var(--bs-border-color);
+    }
+    .chart-container {
+        position: relative;
+        width: 100%;
+        max-width: 600px;
+        margin-inline: auto;
+        height: 300px;
+        max-height: 300px;
+    }
+    @media (min-width: 768px) {
+        .chart-container { height: 350px; max-height: 350px; }
+    }
+    .card-item { transition: all 0.2s ease-in-out; }
+    .card-item:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.28), 0 2px 4px -1px rgba(0, 0, 0, 0.18);
+    }
+    .story-structure input[type=number]::-webkit-inner-spin-button,
+    .story-structure input[type=number]::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+    .concept-badge {
+        display: inline-block;
+        padding: 0.125rem 0.375rem;
+        border-radius: 0.25rem;
+        font-size: 0.7rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-bottom: 0.25rem;
+        margin-right: 0.25rem;
+    }
+    .concept-lie { background-color: #fee2e2; color: #991b1b; }
+    .concept-wound { background-color: #fce7f3; color: #9d174d; }
+    .concept-truth { background-color: #dcfce7; color: #166534; }
+    .concept-want { background-color: #e0f2fe; color: #075985; }
+    .concept-mirror { background-color: #f3e8ff; color: #6b21a8; }
+    .concept-clock { background-color: #ffedd5; color: #c2410c; }
+    .concept-stakes { background-color: #f1f5f9; color: #475569; }
+    .concept-weakness { background-color: #ffe4e6; color: #be123c; }
+    .lens-card {
+        border-left-width: 4px;
+        transition: all 0.2s;
+    }
+    .progress-segment { transition: all 0.3s ease; }
+    .matrix-table th,
+    .matrix-table td {
+        padding: 0.75rem;
+        text-align: left;
+        border-bottom: 1px solid var(--bs-border-color);
+        font-size: 0.85rem;
+    }
+</style>
 
-        .chart-container {
-            position: relative;
-            width: 100%;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-            height: 300px;
-            max-height: 300px;
-        }
-        @media (min-width: 768px) {
-            .chart-container { height: 350px; max-height: 350px; }
-        }
-
-        .card-item { transition: all 0.2s ease-in-out; }
-        .card-item:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-        }
-        
-        /* Hide numbers in number inputs */
-        input[type=number]::-webkit-inner-spin-button, 
-        input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
-
-        /* Estilos Motor Interno */
-        .internal-engine-input {
-            width: 100%;
-            background-color: #fff;
-            border: 1px solid #e7e5e4;
-            border-radius: 0.5rem;
-            padding: 0.75rem;
-            font-size: 0.875rem;
-            color: #44403c;
-            transition: all 0.2s;
-        }
-        .internal-engine-input:focus {
-            outline: none;
-            border-color: #f59e0b;
-            box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.1);
-        }
-        
-        /* Badges de Conceptos */
-        .concept-badge {
-            display: inline-block;
-            padding: 0.125rem 0.375rem;
-            border-radius: 0.25rem;
-            font-size: 0.7rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 0.25rem;
-            margin-right: 0.25rem;
-        }
-        .concept-lie { background-color: #fee2e2; color: #991b1b; }   /* Rojo */
-        .concept-wound { background-color: #fce7f3; color: #9d174d; } /* Rosa */
-        .concept-truth { background-color: #dcfce7; color: #166534; } /* Verde */
-        .concept-want { background-color: #e0f2fe; color: #075985; }  /* Azul */
-        .concept-mirror { background-color: #f3e8ff; color: #6b21a8; } /* Púrpura */
-        .concept-clock { background-color: #ffedd5; color: #c2410c; }  /* Naranja */
-        .concept-stakes { background-color: #f1f5f9; color: #475569; } /* Gris */
-        .concept-weakness { background-color: #ffe4e6; color: #be123c; } /* Rosa oscuro */
-
-        /* Estilos para Lentes Estructurales */
-        .lens-card {
-            border-left-width: 4px;
-            transition: all 0.2s;
-        }
-        .lens-card:hover {
-            background-color: #fff;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-        }
-        .progress-segment {
-            transition: all 0.3s ease;
-        }
-
-        /* Tabla de Convergencia */
-        .matrix-table th, .matrix-table td {
-            padding: 0.75rem;
-            text-align: left;
-            border-bottom: 1px solid #e5e7eb;
-            font-size: 0.85rem;
-        }
-        .matrix-table th {
-            background-color: #f3f4f6;
-            font-weight: 600;
-            color: #374151;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            font-size: 0.75rem;
-        }
-        .matrix-row:hover {
-            background-color: #f9fafb;
-        }
-    </style>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2691096179558388"
-        crossorigin="anonymous"></script>
-    <meta name="google-adsense-account" content="ca-pub-2691096179558388">
-</head>
-<body class="antialiased min-h-screen flex flex-col">
-
-    <!-- Header & Calculator -->
-    <header class="bg-white border-b border-stone-200 sticky top-0 z-30 shadow-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-                <div>
-                    <h1 class="text-2xl font-bold text-stone-800">Guía Estructural Unificada</h1>
-                    <p class="text-sm text-stone-500">Snyder + Motor Interno + Campbell + Vogler + Estructuras Orientales</p>
-                </div>
-                
-                <div class="flex items-center gap-4 bg-stone-50 p-2 rounded-lg border border-stone-200">
-                    <div class="flex flex-col">
-                        <label for="totalWords" class="text-xs font-semibold text-stone-500 uppercase tracking-wide">Total Palabras</label>
-                        <input type="number" id="totalWords" value="100000" class="bg-transparent font-mono text-lg font-bold text-amber-700 focus:outline-none w-32 border-b border-dashed border-stone-300 focus:border-amber-500 transition-colors">
-                        <!-- ID Reinsertado para evitar error JS -->
-                        <span id="overview-total-words" class="hidden">100000</span>
-                    </div>
-                    <div class="h-8 w-px bg-stone-300"></div>
-                    <div class="flex flex-col">
-                        <label for="totalMinutes" class="text-xs font-semibold text-stone-500 uppercase tracking-wide">Minutos</label>
-                        <input type="number" id="totalMinutes" value="120" class="bg-transparent font-mono text-lg font-bold text-stone-700 focus:outline-none w-24 border-b border-dashed border-stone-300 focus:border-stone-500 transition-colors">
-                    </div>
-                    <button id="recalcBtn" class="bg-stone-800 hover:bg-stone-700 text-white p-2 rounded-md transition-colors" title="Recalcular">
-                        <span class="text-sm font-bold">↻</span>
-                    </button>
-                </div>
+<section class="story-structure">
+    <header class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 p-3 mb-4 rounded border border-secondary bg-body-tertiary">
+        <div>
+            <h2 class="h4 mb-1">Herramienta de estructura narrativa</h2>
+            <p class="mb-0 text-body-secondary">Snyder + Motor Interno + Campbell + Vogler + Estructuras Orientales</p>
+        </div>
+        <div class="d-flex align-items-center gap-3 flex-wrap">
+            <div>
+                <label for="totalWords" class="form-label mb-1">Total de palabras</label>
+                <input type="number" id="totalWords" value="100000" class="form-control form-control-sm">
+                <span id="overview-total-words" class="visually-hidden">100000</span>
             </div>
+            <div>
+                <label for="totalMinutes" class="form-label mb-1">Duración en minutos</label>
+                <input type="number" id="totalMinutes" value="120" class="form-control form-control-sm">
+            </div>
+            <button id="recalcBtn" class="btn btn-outline-info" type="button" aria-label="Recalcular estructura" title="Recalcular">
+                <span aria-hidden="true">↻</span>
+            </button>
         </div>
     </header>
 
-    <!-- Main Content -->
-    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+    <div class="row g-4">
         
         <!-- Sidebar Navigation -->
-        <nav class="lg:col-span-2 flex flex-row lg:flex-col gap-2 overflow-x-auto pb-2 lg:pb-0 sticky top-24 h-fit z-20">
+        <nav class="col-12 col-lg-3 d-flex flex-row flex-lg-column gap-2 overflow-x-auto pb-2 pb-lg-0" aria-label="Secciones de la guía">
             <button onclick="switchTab('overview')" id="tab-overview" class="nav-btn bg-stone-800 text-white px-4 py-3 rounded-lg text-left shadow-md flex items-center gap-2 whitespace-nowrap">
                 <span>📊</span> Resumen
             </button>
@@ -186,7 +157,7 @@ ads_type: multiplex
         </nav>
 
         <!-- Content Area -->
-        <div class="lg:col-span-10 min-h-[500px]">
+        <div class="col-12 col-lg-9">
             
             <!-- 1. MOTOR INTERNO VIEW -->
             <div id="view-internal" class="hidden space-y-6 animate-fade-in">
@@ -481,7 +452,8 @@ ads_type: multiplex
             </div>
         </div>
 
-    </main>
+    </div>
+</section>
 
     <!-- JS Logic -->
     <script>
@@ -1206,5 +1178,3 @@ ads_type: multiplex
         {% include ads/page-ad.html default_type="multiplex" %}
     </section>
     {% endif %}
-</body>
-</html>

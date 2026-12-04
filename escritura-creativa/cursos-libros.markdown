@@ -4,8 +4,15 @@
 
 layout: cursos-libros
 title: Libros sobre escritura
-subtitle: Cursos y talleres que he tomado
-permalink: /escritura-creativa/cursos-libros/
+seo_title: Libros sobre escritura
+seo_description: "Conoce la selección de libros, cursos y talleres sobre escritura creativa recopilados por I.A. Galdames, escritor chileno de ciencia ficción."
+keywords: "libros sobre escritura, escritura creativa, escritor chileno, I.A. Galdames"
+subtitle: Libros, cursos y talleres que he tomado
+permalink: /escritura-creativa/libros-de-escritura/
 ads_enabled: true
 ads_type: multiplex
 ---
+
+<h1>Libros sobre escritura</h1>
+
+Conoce libros, cursos y talleres sobre escritura creativa recopilados por I.A. Galdames, escritor chileno de ciencia ficción.
