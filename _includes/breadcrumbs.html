@@ -1,0 +1,70 @@
+{% unless page.url == "/" or page.breadcrumbs == false or page.noindex or page.redirect_to %}
+  {% assign breadcrumb_parts = page.url | remove_first: "/" | split: "/" | reject: "" %}
+  {% assign breadcrumb_path = "" %}
+  {% assign breadcrumb_position = 1 %}
+  <nav aria-label="Migas de pan" class="py-2">
+    <ol class="breadcrumb mb-0" itemscope itemtype="https://schema.org/BreadcrumbList">
+      <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+        <a href="{{ '/' | relative_url }}" itemprop="item"><span itemprop="name">Inicio</span></a>
+        <meta itemprop="position" content="{{ breadcrumb_position }}">
+      </li>
+      {% assign breadcrumb_position = breadcrumb_position | plus: 1 %}
+      {% for segment in breadcrumb_parts %}
+        {% assign breadcrumb_path = breadcrumb_path | append: "/" | append: segment | append: "/" %}
+        {% assign breadcrumb_page = site.pages | where: "url", breadcrumb_path | first %}
+        {% if forloop.last %}
+          {% assign breadcrumb_label = page.title | default: segment | replace: "-", " " %}
+          <li class="breadcrumb-item active" aria-current="page" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+            <span itemprop="name">{{ breadcrumb_label | escape }}</span>
+            <meta itemprop="item" content="{{ page.url | absolute_url }}">
+            <meta itemprop="position" content="{{ breadcrumb_position }}">
+          </li>
+        {% elsif breadcrumb_page %}
+          <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+            <a href="{{ breadcrumb_path | relative_url }}" itemprop="item"><span itemprop="name">{{ breadcrumb_page.title | default: segment | escape }}</span></a>
+            <meta itemprop="position" content="{{ breadcrumb_position }}">
+          </li>
+          {% assign breadcrumb_position = breadcrumb_position | plus: 1 %}
+        {% endif %}
+      {% endfor %}
+    </ol>
+  </nav>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "{{ '/' | absolute_url }}"
+        }
+        {% assign breadcrumb_parts = page.url | remove_first: "/" | split: "/" | reject: "" %}
+        {% assign breadcrumb_path = "" %}
+        {% assign breadcrumb_position = 1 %}
+        {% for segment in breadcrumb_parts %}
+          {% assign breadcrumb_path = breadcrumb_path | append: "/" | append: segment | append: "/" %}
+          {% assign breadcrumb_page = site.pages | where: "url", breadcrumb_path | first %}
+          {% if forloop.last %}
+            {% assign breadcrumb_label = page.title | default: segment | replace: "-", " " %}
+            ,{
+              "@type": "ListItem",
+              "position": {{ breadcrumb_position | plus: 1 }},
+              "name": {{ breadcrumb_label | jsonify }},
+              "item": "{{ page.url | absolute_url }}"
+            }
+          {% elsif breadcrumb_page %}
+            ,{
+              "@type": "ListItem",
+              "position": {{ breadcrumb_position | plus: 1 }},
+              "name": {{ breadcrumb_page.title | default: segment | jsonify }},
+              "item": "{{ breadcrumb_path | absolute_url }}"
+            }
+            {% assign breadcrumb_position = breadcrumb_position | plus: 1 %}
+          {% endif %}
+        {% endfor %}
+      ]
+    }
+  </script>
+{% endunless %}

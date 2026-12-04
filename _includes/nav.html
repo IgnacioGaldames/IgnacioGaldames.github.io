@@ -1,8 +1,8 @@
-<nav class="navbar navbar-expand-lg ">
+<nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
   <div class="container-fluid">
     <a class="navbar-brand" href="{{ site.baseurl }}/"><span class="source-code">-></span>Inicio</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegación">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse text-capitalize" id="navbarNav">
@@ -23,20 +23,24 @@
 
         <!-- Add other links here -->
         <li class="nav-item dropdown border-start border-light-subtle">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Sobre Escritura
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"{% if page.url contains "/escritura-creativa/" %} aria-current="page"{% endif %}>
+            Escritura creativa
           </a>
           <ul class="dropdown-menu">
+            <li>
+              <a class="dropdown-item" href="{{ '/escritura-creativa/' | relative_url }}"{% if page.url == "/escritura-creativa/" %} aria-current="page"{% endif %}>Inicio de escritura creativa</a>
+            </li>
             <li class="">
-              <a class="dropdown-item" href="{{ site.baseurl }}/escritura-creativa/cursos-libros/">libros sobre
-                escritura</a>
+              <a class="dropdown-item" href="{{ '/escritura-creativa/libros-de-escritura/' | relative_url }}"{% if page.url == "/escritura-creativa/libros-de-escritura/" %} aria-current="page"{% endif %}>Libros sobre escritura</a>
             </li>
             <li>
-              <a class="dropdown-item" href="{{ site.baseurl }}/escritura-creativa/largo-historias/">Largo Historias</a>
+              <a class="dropdown-item" href="{{ '/escritura-creativa/largo-historias/' | relative_url }}"{% if page.url == "/escritura-creativa/largo-historias/" %} aria-current="page"{% endif %}>Longitud de historias</a>
             </li>
             <li>
-              <a class="dropdown-item" href="{{ site.baseurl }}/escritura-creativa/dados-de-historias.html">Dados de
-                historias</a>
+              <a class="dropdown-item" href="{{ '/escritura-creativa/dados-de-historias.html' | relative_url }}"{% if page.url == "/escritura-creativa/dados-de-historias.html" %} aria-current="page"{% endif %}>Dados de historias</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="{{ '/escritura-creativa/salva-el-gato.html' | relative_url }}"{% if page.url == "/escritura-creativa/salva-el-gato.html" %} aria-current="page"{% endif %}>Salva el gato</a>
             </li>
           </ul>
         </li>

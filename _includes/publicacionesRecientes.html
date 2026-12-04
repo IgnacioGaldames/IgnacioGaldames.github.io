@@ -3,21 +3,21 @@
     <h4>Publicaciones Recientes</h4>
   </div>
   <div class="col-12">
-    <ul class="list-group">
+    <ul class="list-group gap-2">
       {% assign ultimoLibro = site.libros | sort: "fechaPublicacion" | reverse | first %}
       {% if ultimoLibro %}
-      <li class="list-group-item">
+      <li class="list-group-item rounded">
         <div class=""> Libro: <a href="{{ ultimoLibro.url }}" class="text-capitalize eb-garamond fs-5">{{
             ultimoLibro.nombreItem }}</a></div>
         <a class="btn btn-sm btn-primary py-0 my-2" href="{{ site.baseurl }}/libros/">ver más libros</a>
       </li>
       {% else %}
-      <li class="list-group-item">No hay libros disponibles.</li>
+      <li class="list-group-item rounded">No hay libros disponibles.</li>
       {% endif %}
       {% assign publicacionesOrdenadas = site.cuentos | sort: "fechaItem" | reverse %}
       {% assign ultimaPublicacion = publicacionesOrdenadas | first %}
       {% if ultimaPublicacion %}
-      <li class="list-group-item">
+      <li class="list-group-item rounded">
         <div class="">
           {{ ultimaPublicacion.tipoItem }}: <a href="{{ ultimaPublicacion.urlItem }}"
             class="text-capitalize eb-garamond fs-5" target="_blank">{{
@@ -27,7 +27,7 @@
         <a class="btn btn-sm btn-primary py-0 my-2" href="{{ site.baseurl }}/cuentos/">ver más cuentos</a>
       </li>
       {% else %}
-      <li class="list-group-item">No hay cuentos disponibles.</li>
+      <li class="list-group-item rounded">No hay cuentos disponibles.</li>
       {% endif %}
     </ul>
   </div>
