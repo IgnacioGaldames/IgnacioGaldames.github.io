@@ -23,6 +23,15 @@
       </section>
     </div>
   </main>
+  {% if page.ads_enabled != false %}
+  <section class="container my-4" id="ads">
+    <div class="row">
+      <div class="col-12">
+        {% include ads/page-ad.html default_type="multiplex" %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
   {% include footer.html %}
   <script src="{{ '/assets/js/bundle.js' | relative_url }}"></script>
 </body>

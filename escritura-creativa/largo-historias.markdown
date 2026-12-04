@@ -7,6 +7,8 @@ title: Longitud de historias
 seo_description: "Guía práctica de longitudes para historias de ficción, con rangos de palabras desde la ficción flash y los cuentos hasta novelas cortas y novelas extensas."
 keywords: "longitud de historias, ficción flash, ficción corta, noveleta, novela corta"
 permalink: /escritura-creativa/largo-historias/
+ads_enabled: true
+ads_type: multiplex
 ---
 
 ## Rangos generales de ficción

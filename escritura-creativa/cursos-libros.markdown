@@ -6,4 +6,6 @@ layout: cursos-libros
 title: Libros sobre escritura
 subtitle: Cursos y talleres que he tomado
 permalink: /escritura-creativa/cursos-libros/
+ads_enabled: true
+ads_type: multiplex
 ---

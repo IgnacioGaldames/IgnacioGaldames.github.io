@@ -30,6 +30,10 @@
         {% endfor %}
       </ul>
     </div>
-      {% include ads/anuncio-grafico.html %}
+      {% if page.ads_enabled != false %}
+      <div class="col-md-12">
+        {% include ads/page-ad.html default_type="graphic" %}
+      </div>
+      {% endif %}
   </div>
 </article>
