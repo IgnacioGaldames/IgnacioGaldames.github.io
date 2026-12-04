@@ -1,0 +1,9 @@
+{% if page.ads_enabled != false %}
+  {% assign ads_type = page.ads_type | default: include.default_type | default: "multiplex" %}
+  {% case ads_type %}
+    {% when "multiplex" %}
+      {% include ads/anuncios-multiples.html %}
+    {% when "graphic" %}
+      {% include ads/anuncio-grafico.html %}
+  {% endcase %}
+{% endif %}

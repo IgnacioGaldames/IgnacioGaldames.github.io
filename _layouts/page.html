@@ -16,10 +16,12 @@ layout: default
     </article>
   </div>
 </section>
-<section class="container my-4" id="ads">
-  <div class="row">
-    <div class="col-12">
-      {% include ads/anuncios-multiples.html %}
+{% if page.ads_enabled != false %}
+  <section class="container my-4" id="ads">
+    <div class="row">
+      <div class="col-12">
+        {% include ads/page-ad.html default_type="multiplex" %}
+      </div>
     </div>
-  </div>
-</section>
+  </section>
+{% endif %}

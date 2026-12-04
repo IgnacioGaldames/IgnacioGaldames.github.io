@@ -1,3 +1,7 @@
+---
+ads_enabled: true
+ads_type: multiplex
+---
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -1197,5 +1201,10 @@
 
         window.addEventListener('DOMContentLoaded', init);
     </script>
+    {% if page.ads_enabled != false %}
+    <section class="container my-4" id="ads">
+        {% include ads/page-ad.html default_type="multiplex" %}
+    </section>
+    {% endif %}
 </body>
 </html>
