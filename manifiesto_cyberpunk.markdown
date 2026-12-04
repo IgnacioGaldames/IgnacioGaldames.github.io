@@ -64,3 +64,15 @@ Este es nuestro manifiesto: **el Manifiesto de los Cyberpunks.**
 12. Necesitamos leyes nuevas. Para este mundo. Para este tiempo.
 
 ---
+
+<div class="my-4">
+  <ins class="adsbygoogle"
+    style="display:block"
+    data-ad-client="ca-pub-2691096179558388"
+    data-ad-slot="1553196646"
+    data-ad-format="auto"
+    data-full-width-responsive="true"></ins>
+  <script>
+    (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+</div>
