@@ -22,11 +22,16 @@ title: I. A. Galdames
 subtitle: Escritor chileno de ciencia ficción
 author: I.A. Galdames
 email: caminantestelar@gmail.com
-description: >-
-  I.A. Galdames es un escritor chileno de ciencia ficción y cyberpunk.
-  Autor de Corceles Azules y Corceles Rojos, publica cuentos, ensayos y
-  artículos sobre literatura especulativa, escritura creativa y tecnología.
-  También es desarrollador web e ingeniero de sistemas.
+description: |-
+  I. A. Galdames (Santiago de Chile, 1987) es un escritor chileno de ciencia ficción y literatura especulativa, desarrollador web front-end y una mermelada de ayer.
+
+  Autor de las novelas fix-up Corceles Azules y Corceles Rojos (Editorial Speedwagon), su obra cartografía el subgénero del cyberpunk latinoamericano y el neo-noir. Ambientadas en la decadente y tecnificada ciudad de Santiago de Neo Extremadura, sus historias se alejan del fetiche puramente tecnológico para enfocarse en lo humano: la soledad urbana, el aislamiento, la percepción alterada del tiempo y el existencialismo posthumanista de personajes periféricos.
+
+  Sus cuentos de ficción corta y flash fiction han sido publicados en medios referentes del género en español e inglés, incluyendo la revista estadounidense Neon Dystopia, la histórica revista Axxón, Espejo Humeante, Penumbria, Teoría Omicrón, Anapoyesis, El ojo de Uk y antologías como CyberTerror: Austral y Neon Dreams and Nightmares.
+
+  Con un pie en el código y otro en la narrativa, posee una sólida formación internacional que cruza la literatura tradicional con los medios interactivos. Cuenta con especializaciones en Escritura Creativa por la Universidad Wesleyan, Enseñanza de la Escritura por la Universidad Johns Hopkins, y un Certificado Profesional en Escritura para Videojuegos por la Universidad de Columbia Británica (UBC), además de haberse formado bajo la tutela de Brandon Sanderson y en diplomados de storytelling en la Universidad de Chile y la Pontificia Universidad Católica de Chile.
+
+  Cuando no está depurando código o construyendo distopías con tintes expresionistas, investiga sobre filosofía y arte desde Santiago.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://ignaciogaldames.com" # the base hostname & protocol for your site, e.g. http://example.com
 

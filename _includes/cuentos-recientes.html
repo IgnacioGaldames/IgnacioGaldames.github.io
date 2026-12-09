@@ -1,0 +1,24 @@
+{% assign cuentosRecientes = site.cuentos
+  | where_exp: "cuento", "cuento.published != false"
+  | where_exp: "cuento", "cuento.draft != true"
+  | where_exp: "cuento", "cuento.nombreItem != nil"
+  | where_exp: "cuento", "cuento.fechaPublicacion != nil"
+  | where_exp: "cuento", "cuento.url != nil"
+  | where_exp: "cuento", "cuento.nombreEditorial != 'Speedwagon Media Works'"
+  | sort: "fechaPublicacion"
+  | reverse
+  | slice: 0, 3 %}
+<section class="my-4" aria-labelledby="cuentos-recientes-title">
+  <h2 class="h3" id="cuentos-recientes-title">Cuentos recientes</h2>
+  <ul class="list-group gap-2">
+    {% for cuento in cuentosRecientes %}
+    <li class="list-group-item rounded">
+      <a href="{{ cuento.url | relative_url }}">{{ cuento.nombreItem | escape }}</a>
+      <span class="text-body-secondary">
+        — {{ cuento.nombreEditorial | escape }},
+        <time datetime="{{ cuento.fechaPublicacion | date: '%Y-%m-%d' }}">{{ cuento.fechaPublicacion | date: "%d/%m/%Y" }}</time>
+      </span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

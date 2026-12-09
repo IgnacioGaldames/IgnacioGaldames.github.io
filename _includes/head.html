@@ -11,7 +11,9 @@
 		{%- assign page_title = site.title -%}
 	{%- endif -%}
 
-	{%- if page.subtitle -%}
+	{%- if page.seo_title -%}
+		{%- assign full_title = page_title -%}
+	{%- elsif page.subtitle -%}
 		{%- assign full_title = page_title | append: " | " | append: page.subtitle -%}
 	{%- elsif page.title and site.title != page.title -%}
 		{%- assign full_title = page_title | append: " | " | append: site.title -%}
@@ -28,9 +30,9 @@
 	{%- elsif page.descripcionItem -%}
 		{%- assign meta_description = page.descripcionItem | strip_html | truncate: 160 -%}
 	{%- else -%}
-		{%- assign meta_description = site.description | strip_html | strip_newlines | truncate: 160 -%}
+		{%- assign meta_description = site.description | strip_html | replace: "\n", " " | truncate: 160 -%}
 	{%- endif -%}
-	<meta name="description" content="{{ meta_description | strip_html | strip_newlines | strip | escape }}">
+	<meta name="description" content="{{ meta_description | strip_html | replace: "\n", " " | strip | escape }}">
 
 	{%- comment -%}--- SEO: Keywords ---{%- endcomment -%}
 	{% if page.keywords %}

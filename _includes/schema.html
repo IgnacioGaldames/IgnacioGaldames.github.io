@@ -17,7 +17,7 @@
       },
       {% endif %}
       "jobTitle": "Escritor de ciencia ficción y cyberpunk",
-      "description": "Ignacio Andrés Galdames, conocido como I.A. Galdames, es un escritor chileno de ciencia ficción nacido en 1987. Autor de Corceles Azules y Corceles Rojos.",
+      "description": {{ site.description | strip_html | jsonify }},
       "birthDate": "1987-10-26",
       "birthPlace": {
         "@type": "Place",
@@ -53,7 +53,7 @@
       "@id": "{{ site.url }}#website",
       "url": "{{ site.url }}",
       "name": "{{ site.title }}",
-      "description": "{{ site.description | strip_html | strip_newlines }}",
+      "description": {{ site.description | strip_html | jsonify }},
       "publisher": {
         "@id": "{{ site.url }}#author"
       },
@@ -221,37 +221,4 @@
 }
 </script>
 
-{% elsif page.layout == 'home' %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Qué libros ha publicado I.A. Galdames?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Su primer libro recopilatorio es Corceles Azules (2024), una antología fix-up cyberpunk. Posteriormente publicó la expansión de este universo con Corceles Rojos (2025).{% comment %} También participó en la aclamada antología colectiva CyberTerror: Austral.{% endcomment %}"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Dónde leer los cuentos de Ignacio Galdames?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ha publicado relatos de ciencia ficción en revistas especializadas e independientes de Iberoamérica. Entre ellas destacan: Antología Neon Dreams and Nightmares, Revista Axxón, Espejo Humeante, Revista Anapoyesis, Axioma, Teoría Omicrón, Penumbria, Iguales, El Ojo de Uk y Weird Review."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿A qué género literario pertenece su obra?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sus escritos pertenecen principalmente a la Ciencia Ficción. Más específicamente, transitan entre la soft sci-fi, el Cyberpunk, y la ficción especulativa oscura (weird fiction), incorporando temas de aislamiento, transhumanismo y fuertes inspiraciones del expresionismo alemán."
-      }
-    }
-  ]
-}
-</script>
 {% endif %}
