@@ -1,142 +1,34 @@
-publicaciones:
-  
-  - nombreItem: 
-    fechaItem: 
-    institucionItem: 
-    urlItem: 
-    tipoItem: 
-    datosItem: 
+# Public story entries come from _cuentos front matter; keep venue spellings exact.
+medios:
+  - nombreItem: Neon Dreams and Nightmares
+    tipoItem: Antología
+  - nombreItem: Espejo Humeante
+    tipoItem: Fanzine
+  - nombreItem: Revista Axioma
+    tipoItem: Fanzine
+  - nombreItem: Anapoyesis
+    tipoItem: Fanzine
+  - nombreItem: Teoría Omicron
+    tipoItem: Fanzine
+  - nombreItem: Penumbria
+    tipoItem: Fanzine
+  - nombreItem: Revista Iguales
+    tipoItem: Fanzine
+  - nombreItem: Revista Axxon
+    tipoItem: Fanzine
+  - nombreItem: El ojo de Uk
+    tipoItem: Fanzine
+  - nombreItem: El Axioma Revista
+    tipoItem: Fanzine
+  - nombreItem: Weird Review
+    tipoItem: Fanzine
 
-  - nombreItem: The scream decelerated
-    fechaItem: 2019/09/19
-    institucionItem: Neon Dreams and Nightmares
-    urlItem: https://amzn.to/3YG2sz9
-    tipoItem: Ficción Corta
-    datosItem:
-    
-  - nombreItem: Iris
-    fechaItem: 2019/09/19
-    institucionItem: Neon Dreams and Nightmares
-    urlItem: https://amzn.to/3YG2sz9
-    tipoItem: Ficción Corta
-    datosItem:
-    
-  - nombreItem: El Chinchinero (versión espejo)
-    fechaItem: 2021/12/28
-    institucionItem: Espejo Humeante
-    urlItem: https://espejohumeanterevista.wordpress.com/2021/12/28/el-chinchinero/
-    enlace: false
-    tipoItem: Ficción Corta
-    datosItem: 1559 palabras
-    
-  - nombreItem: Alrededor de la decadencia
-    fechaItem: 2022/08/27
-    institucionItem: Espejo Humeante
-    urlItem: https://espejohumeanterevista.wordpress.com/2023/01/01/todos-tus-malditos-caballos-subiendo-al-cielo/
-    tipoItem: Ficción Corta
-    datosItem: 1999 palabras
-    
-  - nombreItem: La reserva de animales
-    fechaItem: 2022/11/02
-    institucionItem: Revista Axioma
-    urlItem: https://elaxiomablog.wordpress.com/2022/11/02/la-reserva-de-animales-i-a-galdames/
-    tipoItem: Ficción Corta
-    datosItem: 666 palabras
-    
-  - nombreItem: Todos tus malditos caballos subiendo al cielo (versión espejo)
-    fechaItem: 2023/01/01
-    institucionItem: Espejo Humeante
-    urlItem: https://espejohumeanterevista.wordpress.com/2023/01/01/todos-tus-malditos-caballos-subiendo-al-cielo/
-    enlace: false
-    tipoItem: Ficción Corta
-    datosItem: 1199 palabras
-    
-  - nombreItem: lloverá en un día soleado (versión anapoyesis)
-    fechaItem: 2023/01/01
-    institucionItem: Anapoyesis
-    urlItem: https://issuu.com/anapoyesis/docs/guerra
-    enlace: false
-    tipoItem: Ficción Corta
-    datosItem: 1141 palabras
-    
-  - nombreItem: El último Nivel (versión Omicrón)
-    fechaItem: 2023/04/28
-    institucionItem: Teoría Omicron
-    urlItem: https://teoriaomicron.com/cronistas-omicron-el-ultimo-nivel/
-    enlace: false
-    tipoItem: Ficción Corta
-    datosItem: 2260 palabras
-    
-  - nombreItem: Entre el bosque y la butaca
-    fechaItem: 2023/04/28
-    institucionItem: Penumbria
-    urlItem: https://www.penumbria.mx/penumbria-cinefila/
-    tipoItem: Ficción Flash
-    datosItem: 993 palabras
-    
-  - nombreItem: Una idea viajera (versión Espejo)
-    fechaItem: 2023/08/02
-    institucionItem: Espejo Humeante
-    urlItem: https://espejohumeanterevista.wordpress.com/2023/08/02/una-idea-viajera/
-    enlace: false
-    tipoItem: Ficción Corta
-    datosItem: 1545 palabras
-    
-  - nombreItem: En marcha, seguramente hacia alguna parte (versión Iguales)
-    fechaItem: 2023/08/28
-    institucionItem: Revista Iguales
-    urlItem: https://drive.google.com/file/d/1TI2VzAfDXEd8YEu7hOBWxlP7pqYHwiQ4/view
-    enlace: false
-    tipoItem: Ficción Corta
-    datosItem: 2217 palabras
-    
-  - nombreItem: la playa lunar (versión ojo)
-    fechaItem: 2023/11/30
-    institucionItem: El ojo de Uk
-    urlItem: https://elojodeuk.com/2023/11/30/la-playa-lunar/
-    enlace: false
-    tipoItem: Ficción Corta
-    datosItem: 1673 palabras
-    
-  - nombreItem: mi sueño de una serpiente mítica (versión Axxioma)
-    fechaItem: 2024/03/05
-    institucionItem: El Axioma Revista
-    # urlItem: https://lektu.com/l/el-axioma/el-axioma-no-hispanocyberpunk/22856
-    tipoItem: Ficción Corta
-    datosItem: 1992 palabras
-    
-  - nombreItem: El Cosmos hecho carne
-    fechaItem: 2024/03/31
-    institucionItem: Espejo Humeante
-    urlItem: https://espejohumeanterevista.wordpress.com/2024/03/31/el-cosmos-hecho-carne/
-    tipoItem: Ficción Corta
-    datosItem: 2045 palabras
-    
-  - nombreItem: los amaré en todos los tiempos
-    fechaItem: 2024/06/01
-    institucionItem: Revista Axxon
-    urlItem: https://axxon.com.ar/rev/2024/06/amare-en-todos-tiempos-ignacio-galdames/
-    tipoItem: Ficción Corta
-    datosItem: 6026 palabras
-
-  # - nombreItem: Nullaris
-  #   fechaItem: 2024/09/28
-  #   institucionItem: 'CyberTerror: AUSTRAL'
-  #   urlItem: https://lektu.com/l/speedwagon-media-works/cyberterror-austral/23546
-  #   tipoItem: Ficción Corta - Antología
-  #   datosItem: 2928 palabras
-
-  - nombreItem: El precio de cada despedida
-    fechaItem: 2024/10/05
-    institucionItem: Weird Review
-    urlItem: http://ignaciogaldames.com/assets/pdf/Fanzine3_Final.pdf
-    tipoItem: Ficción Flash - Fanzine
-    datosItem: 251 palabras
-
-  - nombreItem: Sintonizando el mañana
-    fechaItem: 2025/05/01
-    institucionItem: Anapoyesis
-    urlItem: https://online.fliphtml5.com/qlffj/awer/#p=125
-    tipoItem: Ficción Corta - Antología
-    datosItem: 2547 palabras
-    postAsociado: noticias/lanzamientos/2025/06/09/sintonizando-el-mañana
+# Venues without an individual story record in the site collection.
+medios_adicionales:
+  - nombreItem: "Cyberterror: Austral"
+    tipoItem: Antología
+    fechaItem: 2024/09/28
+  - nombreItem: Mundos Posibles
+    tipoItem: Fanzine
+    anioItem: 2025
+    fechaExactaIndicada: false
