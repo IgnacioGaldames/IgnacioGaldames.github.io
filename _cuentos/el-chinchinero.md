@@ -32,7 +32,7 @@ playlistAmazonMusicId:
 adobeAero: 
 postAsociado:
 itemDestacado: false
-------
+---
 
 **"El Chinchinero"** es un relato de ciencia ficción y cyberpunk escrito por el autor chileno **Ignacio Galdames** (I.A. Galdames). Esta obra forma parte de la antología *[Corceles Azules](/libros/corceles_azules.html)* y destaca dentro de la literatura cyberpunk latinoamericana por su profunda crítica social y su integración de elementos culturales propios de Chile.
 

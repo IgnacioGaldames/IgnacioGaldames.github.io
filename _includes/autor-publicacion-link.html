@@ -1,0 +1,8 @@
+{% assign story_title = include.story.title | default: include.story.nombreItem %}
+{% if include.story.url %}
+  <a href="{{ include.story.url | relative_url }}">{{ story_title | escape }}</a>
+{% elsif include.story.urlItem %}
+  <a href="{{ include.story.urlItem | escape }}" target="_blank" rel="noopener noreferrer">{{ story_title | escape }}<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+{% else %}
+  {{ story_title | escape }}
+{% endif %}
