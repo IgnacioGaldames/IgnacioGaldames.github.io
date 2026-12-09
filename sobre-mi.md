@@ -27,16 +27,68 @@ Algunas de ellos son:
 ## Mis Cuentos Publicados
 He publicado los siguientes cuentos en diversas revistas y antologías:
 
-<p>
-	{% assign cuentosOrdenados = site.cuentos | sort: "fechaPublicacion" | reverse %}
-		<ul>
-		{% for miItem in cuentosOrdenados %}
-			{% if miItem.nombreItem %}
-				<a href="{{ miItem.url }}"><li>{% if miItem.tipoItem %}<b>{{ miItem.tipoItem }}:</b>{% endif %} {{ miItem.nombreItem }} en {{ miItem.institucionItem }}, <small><span class="fw-lighter">{{ miItem.fechaItem }}</span></small></li></a>
+{% assign cuentosOrdenados = site.data.mis_publicaciones.publicaciones | sort: "fechaItem" | reverse %}
+<ul>
+	{% for miItem in cuentosOrdenados %}
+		{% if miItem.nombreItem %}
+			{% assign tituloPublicacion = miItem.nombreItem | downcase %}
+			{% assign cuentoPagina = nil %}
+			{% for cuento in site.cuentos %}
+				{% assign tituloCuento = cuento.nombreItem | downcase %}
+				{% if tituloPublicacion contains tituloCuento %}
+					{% assign cuentoPagina = cuento %}
+					{% break %}
+				{% endif %}
+			{% endfor %}
+			{% assign tipoFiccion = miItem.tipoItem | split: " - " | first %}
+			{% assign nombreMedio = miItem.institucionItem %}
+			{% if nombreMedio == "El Axioma Revista" %}
+				{% assign nombreMedio = "Revista Axioma" %}
 			{% endif %}
-		{% endfor %}
-	</ul>
-</p>
+			<li>
+				<b>{{ tipoFiccion }}:</b>
+				{% if cuentoPagina.url %}<a href="{{ cuentoPagina.url | relative_url }}">{{ miItem.nombreItem }}</a>{% else %}{{ miItem.nombreItem }}{% endif %}.
+				{% if miItem.nombreItem == "Sintonizando el mañana" %}
+					Publicado en la antología <cite>En el umbral de realidades alternas</cite> de la revista <cite>{{ nombreMedio }}</cite>.
+				{% elsif nombreMedio == "Neon Dreams and Nightmares" %}
+					Publicado en la antología <cite>{{ nombreMedio }}</cite>.
+				{% elsif miItem.tipoItem contains "Fanzine" %}
+					Publicado en el fanzine <cite>{{ nombreMedio }}</cite>.
+				{% elsif nombreMedio contains "Revista" %}
+					Publicado en <cite>{{ nombreMedio }}</cite>.
+				{% else %}
+					Publicado en la revista <cite>{{ nombreMedio }}</cite>.
+				{% endif %}
+				<time class="fw-lighter" datetime="{{ miItem.fechaItem | date: '%Y-%m-%d' }}">{{ miItem.fechaItem | date: "%d/%m/%Y" }}</time>
+			</li>
+		{% endif %}
+	{% endfor %}
+</ul>
+
+### Revistas donde he publicado
+
+Ordenadas por la fecha de mi primera publicación registrada en cada revista:
+
+{% assign publicacionesOrdenadas = site.data.mis_publicaciones.publicaciones | sort: "fechaItem" %}
+{% assign revistasVistas = "" %}
+<ul>
+	{% for miItem in publicacionesOrdenadas %}
+		{% if miItem.nombreItem and miItem.institucionItem != "Neon Dreams and Nightmares" and miItem.institucionItem != "Weird Review" %}
+			{% assign nombreRevista = miItem.institucionItem %}
+			{% if nombreRevista == "El Axioma Revista" %}
+				{% assign nombreRevista = "Revista Axioma" %}
+			{% endif %}
+			{% capture marcadorRevista %}|{{ nombreRevista }}|{% endcapture %}
+			{% unless revistasVistas contains marcadorRevista %}
+				{% assign revistasVistas = revistasVistas | append: marcadorRevista %}
+				<li>
+					{% if miItem.urlItem %}<a href="{{ miItem.urlItem }}" target="_blank" rel="noopener noreferrer">{{ nombreRevista }}</a>{% else %}{{ nombreRevista }}{% endif %}
+					<time class="fw-lighter" datetime="{{ miItem.fechaItem | date: '%Y-%m-%d' }}">{{ miItem.fechaItem | date: "%d/%m/%Y" }}</time>
+				</li>
+			{% endunless %}
+		{% endif %}
+	{% endfor %}
+</ul>
 
 ## Mis libros
 
