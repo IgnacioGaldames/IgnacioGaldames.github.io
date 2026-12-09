@@ -10,7 +10,7 @@ nombreColeccion:
 fechaPublicacion: 2021/12/28
 portadaItem:
 descripcionItem: 
-palabras: 
+palabras: 1559
 paginas:
 asin:
 isbn:

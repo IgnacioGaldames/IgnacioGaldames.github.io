@@ -9,7 +9,7 @@ nombreColeccion:
 fechaPublicacion: 2024/03/31
 portadaItem:
 descripcionItem: 
-palabras: 
+palabras: 2045
 paginas:
 asin:
 isbn:

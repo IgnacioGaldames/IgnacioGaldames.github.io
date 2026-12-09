@@ -3,6 +3,7 @@ layout: cuento
 title: Danzando sobre el bosque de mi piel
 nombreItem: Danzando sobre el bosque de mi piel
 tipoItem: Ficción Corta
+palabras:
 en_libros: [corceles_rojos]
 nombreEditorial: Speedwagon Media Works
 fechaPublicacion: 2025/07/09

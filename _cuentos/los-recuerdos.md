@@ -3,6 +3,7 @@ layout: cuento
 title: Los recuerdos
 nombreItem: Los recuerdos
 tipoItem: Ficción Corta
+palabras:
 en_libros: [corceles_rojos]
 nombreEditorial: Speedwagon Media Works
 fechaPublicacion: 2025/07/09

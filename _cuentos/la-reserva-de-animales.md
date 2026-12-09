@@ -11,7 +11,7 @@ nombreColeccion:
 fechaPublicacion: 2022/11/02
 portadaItem:
 descripcionItem: 
-palabras: 
+palabras: 666
 paginas:
 asin:
 isbn:

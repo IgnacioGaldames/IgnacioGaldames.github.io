@@ -10,7 +10,7 @@ nombreColeccion:
 fechaPublicacion: 2024/06/01
 portadaItem:
 descripcionItem: 
-palabras: 
+palabras: 6026
 paginas:
 asin:
 isbn:

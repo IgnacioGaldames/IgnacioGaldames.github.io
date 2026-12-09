@@ -9,7 +9,7 @@ nombreColeccion:
 fechaPublicacion: 2022/08/27
 portadaItem:
 descripcionItem: 
-palabras: 
+palabras: 1999
 paginas:
 asin:
 isbn:

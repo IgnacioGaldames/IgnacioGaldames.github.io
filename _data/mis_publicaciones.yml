@@ -25,9 +25,9 @@ medios:
 
 # Venues without an individual story record in the site collection.
 medios_adicionales:
-  - nombreItem: "Cyberterror: Austral"
-    tipoItem: Antología
-    fechaItem: 2024/09/28
+  # - nombreItem: "Cyberterror: Austral"
+  #   tipoItem: Antología
+  #   fechaItem: 2024/09/28
   - nombreItem: Mundos Posibles
     tipoItem: Fanzine
     anioItem: 2025

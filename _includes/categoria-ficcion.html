@@ -1,0 +1,13 @@
+{%- assign palabras = include.palabras | plus: 0 -%}
+{%- if include.palabras != nil and include.palabras != "" -%}
+  {%- for rango in site.data.categorias_ficcion.rangos -%}
+    {%- assign minimo = rango.minimo | plus: 0 -%}
+    {%- if rango.maximo -%}
+      {%- assign maximo = rango.maximo | plus: 0 -%}
+      {%- if palabras >= minimo and palabras <= maximo -%}{{ rango.clave }}{%- break -%}{%- endif -%}
+    {%- elsif palabras >= minimo -%}
+      {{- rango.clave -}}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}

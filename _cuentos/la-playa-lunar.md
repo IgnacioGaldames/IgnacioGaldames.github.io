@@ -11,7 +11,7 @@ nombreColeccion:
 fechaPublicacion: 2023/11/30
 portadaItem:
 descripcionItem: 
-palabras: 
+palabras: 1673
 paginas:
 asin:
 isbn:

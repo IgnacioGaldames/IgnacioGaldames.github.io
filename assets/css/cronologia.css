@@ -1,19 +1,33 @@
 :root {
   --timeline-publication-book: #9a3412;
-  --timeline-publication-story: #c2410c;
+  --timeline-publication-flash: #a43c0e;
+  --timeline-publication-short: #c2410c;
+  --timeline-publication-noveleta: #b45309;
+  --timeline-publication-novela-short: #9a3412;
+  --timeline-publication-novela: #7c2d12;
+  --timeline-publication-unclassified: #8a3d12;
   --timeline-study-professional: #1d4ed8;
   --timeline-study-diploma: #0e7490;
   --timeline-study-certificate: #2563a0;
+  --timeline-study-specialization: #155e75;
   --timeline-study-course: #486581;
+  --timeline-study-workshop: #0369a1;
 }
 
 [data-bs-theme="dark"] {
   --timeline-publication-book: #fb923c;
-  --timeline-publication-story: #fdba74;
+  --timeline-publication-flash: #fbbf24;
+  --timeline-publication-short: #fdba74;
+  --timeline-publication-noveleta: #fb923c;
+  --timeline-publication-novela-short: #fed7aa;
+  --timeline-publication-novela: #fb923c;
+  --timeline-publication-unclassified: #fdba74;
   --timeline-study-professional: #60a5fa;
   --timeline-study-diploma: #22d3ee;
   --timeline-study-certificate: #38bdf8;
+  --timeline-study-specialization: #22d3ee;
   --timeline-study-course: #7dd3fc;
+  --timeline-study-workshop: #67e8f9;
 }
 
 .timeline-intro {
@@ -58,8 +72,28 @@
   --timeline-accent: var(--timeline-publication-book);
 }
 
-.timeline-filters [data-timeline-filter="story"] {
-  --timeline-accent: var(--timeline-publication-story);
+.timeline-filters [data-timeline-filter="ficcion-flash"] {
+  --timeline-accent: var(--timeline-publication-flash);
+}
+
+.timeline-filters [data-timeline-filter="ficcion-corta"] {
+  --timeline-accent: var(--timeline-publication-short);
+}
+
+.timeline-filters [data-timeline-filter="noveleta"] {
+  --timeline-accent: var(--timeline-publication-noveleta);
+}
+
+.timeline-filters [data-timeline-filter="novela-corta"] {
+  --timeline-accent: var(--timeline-publication-novela-short);
+}
+
+.timeline-filters [data-timeline-filter="novela"] {
+  --timeline-accent: var(--timeline-publication-novela);
+}
+
+.timeline-filters [data-timeline-filter="sin-clasificar"] {
+  --timeline-accent: var(--timeline-publication-unclassified);
 }
 
 .timeline-filters [data-timeline-filter="professional"] {
@@ -70,12 +104,20 @@
   --timeline-accent: var(--timeline-study-diploma);
 }
 
+.timeline-filters [data-timeline-filter="specialization"] {
+  --timeline-accent: var(--timeline-study-specialization);
+}
+
 .timeline-filters [data-timeline-filter="certificate"] {
   --timeline-accent: var(--timeline-study-certificate);
 }
 
 .timeline-filters [data-timeline-filter="course"] {
   --timeline-accent: var(--timeline-study-course);
+}
+
+.timeline-filters [data-timeline-filter="workshop"] {
+  --timeline-accent: var(--timeline-study-workshop);
 }
 
 [data-bs-theme="dark"] .timeline-filters [data-timeline-filter]:not([class*="btn-outline-"]),
@@ -194,8 +236,28 @@
   font-size: 1.2rem;
 }
 
-.timeline-item--story {
-  --timeline-accent: var(--timeline-publication-story);
+.timeline-item--ficcion-flash {
+  --timeline-accent: var(--timeline-publication-flash);
+}
+
+.timeline-item--ficcion-corta {
+  --timeline-accent: var(--timeline-publication-short);
+}
+
+.timeline-item--noveleta {
+  --timeline-accent: var(--timeline-publication-noveleta);
+}
+
+.timeline-item--novela-corta {
+  --timeline-accent: var(--timeline-publication-novela-short);
+}
+
+.timeline-item--novela {
+  --timeline-accent: var(--timeline-publication-novela);
+}
+
+.timeline-item--sin-clasificar {
+  --timeline-accent: var(--timeline-publication-unclassified);
 }
 
 .timeline-item--professional {
@@ -211,12 +273,20 @@
   --timeline-accent: var(--timeline-study-diploma);
 }
 
+.timeline-item--specialization {
+  --timeline-accent: var(--timeline-study-specialization);
+}
+
 .timeline-item--certificate {
   --timeline-accent: var(--timeline-study-certificate);
 }
 
 .timeline-item--course {
   --timeline-accent: var(--timeline-study-course);
+}
+
+.timeline-item--workshop {
+  --timeline-accent: var(--timeline-study-workshop);
 }
 
 .timeline-item[data-timeline-item][hidden] {

@@ -10,7 +10,7 @@ nombreColeccion:
 fechaPublicacion: 2023/04/28
 portadaItem:
 descripcionItem: 
-palabras: 
+palabras: 2260
 paginas:
 asin:
 isbn:

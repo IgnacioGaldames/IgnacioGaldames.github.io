@@ -6,7 +6,14 @@
     {% else %}
   <li class="list-group-item d-flex flex-column py-3">
     {% endif %}
-    {%if miItem.tipoItem %}
+    {% if miItem.layout == "cuento" %}
+    {% capture categoria_ficcion %}{% include categoria-ficcion.html palabras=miItem.palabras %}{% endcapture %}
+    {% assign categoria_ficcion = categoria_ficcion | strip %}
+    {% assign categoria_ficcion_data = site.data.categorias_ficcion.rangos | where: "clave", categoria_ficcion | first %}
+    <div class="futura fs-6 fw-lighter text-light text-muted">
+      {% if categoria_ficcion_data %}{{ categoria_ficcion_data.etiqueta }}{% else %}Extensión no registrada{% endif %}
+    </div>
+    {% elsif miItem.tipoItem %}
     <div class="text-capitalize futura fs-6 fw-lighter text-light text-muted">
       {{ miItem.tipoItem }}
     </div>

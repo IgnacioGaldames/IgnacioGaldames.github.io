@@ -2,7 +2,6 @@
 layout: page
 title: I. A. Galdames 
 permalink: /wiki/i-a-galdames/
-description: Biografía de I.A. Galdames (Ignacio Andrés Galdames), escritor chileno de ciencia ficción y cyberpunk. Autor de Corceles Azules y Corceles Rojos.
 ---
 
 <script type="application/ld+json">
@@ -10,6 +9,7 @@ description: Biografía de I.A. Galdames (Ignacio Andrés Galdames), escritor ch
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "I.A. Galdames",
+  "description": {{ site.description | jsonify }},
   "givenName": "Ignacio Andrés",
   "familyName": "Galdames",
   "birthDate": "1987",
@@ -17,8 +17,7 @@ description: Biografía de I.A. Galdames (Ignacio Andrés Galdames), escritor ch
   "nationality": "Chileno",
   "jobTitle": [
     "Escritor",
-    "Desarrollador Web",
-    "Ingeniero de Sistemas"
+    "Desarrollador Web Front End"
   ],
   "knowsAbout": ["Ciencia Ficción", "Cyberpunk", "Escritura Creativa", "Posthumanismo"],
   "alumniOf": [
@@ -106,7 +105,7 @@ description: Biografía de I.A. Galdames (Ignacio Andrés Galdames), escritor ch
       </tr>
       <tr>
         <th>Ocupación</th>
-        <td>Escritor, desarrollador web, ingeniero de sistemas</td>
+        <td>Escritor, desarrollador web front end</td>
       </tr>
       <tr>
         <th>Nacionalidad</th>
@@ -128,7 +127,7 @@ description: Biografía de I.A. Galdames (Ignacio Andrés Galdames), escritor ch
   </table>
 </div>
 
-I.A. Galdames** (n. 1987), seudónimo de '''Ignacio Andrés Galdames''', es un escritor y desarrollador web chileno. Es reconocido principalmente por su obra literaria en los géneros de ciencia ficción, cyberpunk y ficción especulativa, destacando sus libros de relatos *fix-up* [[Corceles Azules]] (2024) y  Corceles Rojos (2025).
+{{ site.description }}
 
 Sus escritos se caracterizan por presentar una profunda reflexión sobre el posthumanismo, el existencialismo y la psique humana en escenarios tecnológicos y desoladores.
 
@@ -208,7 +207,10 @@ He publicado los siguientes cuentos en diversas revistas y antologías:
     <ul>
     {% for miItem in cuentosOrdenados %}
       {% if miItem.nombreItem %}
-        <a href="{{ miItem.url }}"><li>{% if miItem.tipoItem %}<b>{{ miItem.tipoItem }}:</b>{% endif %} {{ miItem.nombreItem }} en {{ miItem.institucionItem }}, <small><span class="fw-lighter">{{ miItem.fechaItem }}</span></small></li></a>
+        {% capture categoriaFiccion %}{% include categoria-ficcion.html palabras=miItem.palabras %}{% endcapture %}
+        {% assign categoriaFiccion = categoriaFiccion | strip %}
+        {% assign categoriaFiccionData = site.data.categorias_ficcion.rangos | where: "clave", categoriaFiccion | first %}
+        <a href="{{ miItem.url }}"><li><b>{% if categoriaFiccionData %}{{ categoriaFiccionData.etiqueta }}{% else %}Extensión no registrada{% endif %}:</b> {{ miItem.nombreItem }} en {{ miItem.institucionItem }}, <small><span class="fw-lighter">{{ miItem.fechaItem }}</span></small></li></a>
       {% endif %}
     {% endfor %}
   </ul>
