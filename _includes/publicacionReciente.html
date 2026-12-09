@@ -1,30 +1,66 @@
 <div class="row my-1" id="publicacionReciente">
   <div class="col-12">
+    {% assign publicaciones = site.libros | concat: site.cuentos %}
+    {% assign fechaMasReciente = "" %}
+    {% assign publicacionMasReciente = nil %}
+    {% assign tipoMasReciente = "" %}
+    {% assign urlMasReciente = "" %}
+    {% assign urlExterna = false %}
 
-    {% assign ultimoLibro = site.libros | sort: "fechaPublicacion" | reverse | first %}
-    {% assign ultimoCuento = site.cuentos | sort: "fechaItem" | reverse | first %}
+    {% for publicacion in publicaciones %}
+      {% assign sello = publicacion.nombreEditorial | default: "" | downcase %}
+      {% assign tipoRegistro = publicacion.tipoItem | default: "" | downcase %}
+      {% assign fechaNormalizada = "" %}
+      {% assign esPublicacionVerificable = false %}
 
-    {% assign fechaLibro = ultimoLibro.fechaPublicacion | default: "0000/00/00" %}
-    {% assign fechaCuento = ultimoCuento.fechaItem | default: "0000/00/00" %}
+      {% if publicacion.published != false and publicacion.draft != true and publicacion.nombreItem and publicacion.nombreEditorial and publicacion.fechaPublicacion and publicacion.url %}
+        {% assign fechaNormalizada = publicacion.fechaPublicacion | date: "%Y%m%d" %}
+        {% if publicacion.layout == "libro" %}
+          {% assign esPublicacionVerificable = true %}
+          {% assign medio = site.data.mis_publicaciones.medios | where: "nombreItem", publicacion.nombreItem | first %}
+          {% assign tipoMedio = medio.tipoItem | default: "" | downcase %}
+          {% if tipoRegistro contains "antolog" or tipoMedio contains "antolog" %}
+            {% assign tipoPublicacion = "ANTHOLOGY" %}
+          {% else %}
+            {% assign tipoPublicacion = "LIBRO" %}
+          {% endif %}
+          {% assign urlPublicacion = publicacion.url | relative_url %}
+          {% assign esUrlExterna = false %}
+        {% elsif publicacion.layout == "cuento" %}
+          {% unless sello contains "speedwagon media works" %}
+            {% assign esPublicacionVerificable = true %}
+            {% assign tipoPublicacion = "CUENTO" %}
+            {% if publicacion.urlItem contains "://" %}
+              {% assign urlPublicacion = publicacion.urlItem %}
+              {% assign esUrlExterna = true %}
+            {% elsif publicacion.urlItem %}
+              {% assign urlPublicacion = publicacion.urlItem | relative_url %}
+              {% assign esUrlExterna = false %}
+            {% else %}
+              {% assign urlPublicacion = publicacion.url | relative_url %}
+              {% assign esUrlExterna = false %}
+            {% endif %}
+          {% endunless %}
+        {% endif %}
+      {% endif %}
 
-    {% if fechaLibro >= fechaCuento %}
-      {% assign ultimaPublicacion = ultimoLibro %}
-      {% assign tipo = "Libro" %}
-      {% assign urlDestino = ultimoLibro.url %}
-      {% assign institucion = ultimoLibro.nombreEditorial %}
-    {% else %}
-      {% assign ultimaPublicacion = ultimoCuento %}
-      {% assign tipo = ultimoCuento.tipoItem | default: "Cuento" %}
-      {% assign urlDestino = ultimoCuento.urlItem | default: ultimoCuento.url %}
-      {% assign institucion = ultimoCuento.institucionItem %}
-    {% endif %}
+      {% if esPublicacionVerificable %}
+        {% if fechaMasReciente == "" or fechaNormalizada > fechaMasReciente %}
+          {% assign fechaMasReciente = fechaNormalizada %}
+          {% assign publicacionMasReciente = publicacion %}
+          {% assign tipoMasReciente = tipoPublicacion %}
+          {% assign urlMasReciente = urlPublicacion %}
+          {% assign urlExterna = esUrlExterna %}
+        {% endif %}
+      {% endif %}
+    {% endfor %}
 
-    {% if ultimaPublicacion %}
+    {% if publicacionMasReciente %}
     <div class="source-code text-start mt-2 mb-3">
       <span class="text-success">> ÚLTIMA_ENTRADA_DETECTADA:</span>
-      <span class="fs-8 text-muted">[{{ tipo | upcase }}]</span>
-      <a href="{{ urlDestino }}" class="text-capitalize text-info glow-data fs-7" target="_blank">
-        {{ ultimaPublicacion.nombreItem }} - {{ institucion }}
+      <span class="fs-8 text-muted">[{{ tipoMasReciente }}]</span>
+      <a href="{{ urlMasReciente | escape }}" class="text-capitalize text-info glow-data fs-7"{% if urlExterna %} target="_blank" rel="noopener noreferrer"{% endif %}>
+        {{ publicacionMasReciente.nombreItem | escape }} - {{ publicacionMasReciente.nombreEditorial | escape }}
       </a>
       <span class="ms-1 text-warning fs-8">[ESTADO: DESENCRIPTADO]</span>
     </div>
