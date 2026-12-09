@@ -10,7 +10,7 @@ nombreColeccion:
 fechaPublicacion: 2023/08/28
 portadaItem:
 descripcionItem: 
-palabras: 
+palabras: 2217
 paginas:
 asin:
 isbn:

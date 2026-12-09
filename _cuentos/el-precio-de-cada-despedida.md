@@ -10,7 +10,7 @@ nombreColeccion:
 fechaPublicacion: 2024/10/05
 portadaItem:
 descripcionItem: 
-palabras: 
+palabras: 251
 paginas:
 asin:
 isbn:

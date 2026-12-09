@@ -11,7 +11,7 @@ nombreColeccion:
 fechaPublicacion: 2024/03/05
 portadaItem:
 descripcionItem: 
-palabras: 
+palabras: 1992
 paginas:
 asin:
 isbn:

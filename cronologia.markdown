@@ -10,21 +10,57 @@ ads_enabled: false
 
 <p class="timeline-intro">Publicaciones y formación de I.A. Galdames, ordenadas desde el primer registro disponible.</p>
 
-<div class="timeline-filters" role="group" aria-label="Filtrar hitos de la cronología">
-  <button class="btn btn-sm btn-warning" type="button" data-timeline-filter="book" data-active-class="btn-warning" data-outline-class="btn-outline-warning" aria-pressed="true" disabled>Libro o antología</button>
-  <button class="btn btn-sm btn-danger" type="button" data-timeline-filter="story" data-active-class="btn-danger" data-outline-class="btn-outline-danger" aria-pressed="true" disabled>Cuento</button>
-  <button class="btn btn-sm btn-primary" type="button" data-timeline-filter="professional" data-active-class="btn-primary" data-outline-class="btn-outline-primary" aria-pressed="true" disabled>Certificación profesional</button>
-  <button class="btn btn-sm btn-primary" type="button" data-timeline-filter="certificate" data-active-class="btn-primary" data-outline-class="btn-outline-primary" aria-pressed="true" disabled>Certificación</button>
-  <button class="btn btn-sm btn-primary" type="button" data-timeline-filter="diploma" data-active-class="btn-primary" data-outline-class="btn-outline-primary" aria-pressed="true" disabled>Diplomado o especialización</button>
-  <button class="btn btn-sm btn-primary" type="button" data-timeline-filter="course" data-active-class="btn-primary" data-outline-class="btn-outline-primary" aria-pressed="true" disabled>Curso o taller</button>
-</div>
-<p class="visually-hidden" data-timeline-status aria-live="polite"></p>
-
 {% assign stories_with_publisher = site.cuentos | where_exp: "item", "item.nombreEditorial" %}
 {% assign story_publications = stories_with_publisher | where_exp: "item", "item.nombreEditorial != 'Speedwagon Media Works'" %}
 {% assign anthology_venues = site.data.mis_publicaciones.medios_adicionales | where: "tipoItem", "Antología" %}
 {% assign all_books = site.libros %}
 {% assign all_studies = site.data.mis_cursos.cursos %}
+{% assign study_categories = "" %}
+{% for study in all_studies %}
+  {% capture study_category %}{% include categoria-estudio.html tipo=study.tipoItem %}{% endcapture %}
+  {% assign study_category = study_category | strip %}
+  {% assign study_categories = study_categories | append: "|" | append: study_category | append: "|" %}
+{% endfor %}
+
+<div class="timeline-filters" role="group" aria-label="Filtrar hitos de la cronología">
+  <button class="btn btn-sm btn-warning" type="button" data-timeline-filter="book" data-active-class="btn-warning" data-outline-class="btn-outline-warning" aria-label="Mostrar u ocultar libros y antologías" aria-pressed="true" disabled>Libro o antología</button>
+  {% assign story_categories = "" %}
+  {% for publication in story_publications %}
+    {% capture fiction_category %}{% include categoria-ficcion.html palabras=publication.palabras %}{% endcapture %}
+    {% assign fiction_category = fiction_category | strip %}
+    {% if fiction_category == "" %}{% assign fiction_category = "sin-clasificar" %}{% endif %}
+    {% assign story_categories = story_categories | append: "|" | append: fiction_category | append: "|" %}
+  {% endfor %}
+  {% for range in site.data.categorias_ficcion.rangos %}
+    {% assign category_marker = "|" | append: range.clave | append: "|" %}
+    {% if range.clave == "ficcion-flash" or range.clave == "ficcion-corta" or story_categories contains category_marker %}
+  <button class="btn btn-sm btn-warning" type="button" data-timeline-filter="{{ range.clave }}" data-active-class="btn-warning" data-outline-class="btn-outline-warning" aria-label="Mostrar u ocultar {{ range.etiqueta | downcase }}" aria-pressed="true" disabled>{{ range.etiqueta }}</button>
+    {% endif %}
+  {% endfor %}
+  {% if story_categories contains "|sin-clasificar|" %}
+  <button class="btn btn-sm btn-warning" type="button" data-timeline-filter="sin-clasificar" data-active-class="btn-warning" data-outline-class="btn-outline-warning" aria-label="Mostrar u ocultar publicaciones con extensión no registrada" aria-pressed="true" disabled>Extensión no registrada</button>
+  {% endif %}
+  {% if study_categories contains "|professional|" %}
+  <button class="btn btn-sm btn-primary" type="button" data-timeline-filter="professional" data-active-class="btn-primary" data-outline-class="btn-outline-primary" aria-label="Mostrar u ocultar certificaciones profesionales" aria-pressed="true" disabled>Certificación profesional</button>
+  {% endif %}
+  {% if study_categories contains "|certificate|" %}
+  <button class="btn btn-sm btn-primary" type="button" data-timeline-filter="certificate" data-active-class="btn-primary" data-outline-class="btn-outline-primary" aria-label="Mostrar u ocultar certificaciones" aria-pressed="true" disabled>Certificación</button>
+  {% endif %}
+  {% if study_categories contains "|diploma|" %}
+  <button class="btn btn-sm btn-primary" type="button" data-timeline-filter="diploma" data-active-class="btn-primary" data-outline-class="btn-outline-primary" aria-label="Mostrar u ocultar diplomados" aria-pressed="true" disabled>Diplomado</button>
+  {% endif %}
+  {% if study_categories contains "|specialization|" %}
+  <button class="btn btn-sm btn-primary" type="button" data-timeline-filter="specialization" data-active-class="btn-primary" data-outline-class="btn-outline-primary" aria-label="Mostrar u ocultar programas de especialización" aria-pressed="true" disabled>Programa de especialización</button>
+  {% endif %}
+  {% if study_categories contains "|course|" %}
+  <button class="btn btn-sm btn-primary" type="button" data-timeline-filter="course" data-active-class="btn-primary" data-outline-class="btn-outline-primary" aria-label="Mostrar u ocultar cursos" aria-pressed="true" disabled>Curso</button>
+  {% endif %}
+  {% if study_categories contains "|workshop|" %}
+  <button class="btn btn-sm btn-primary" type="button" data-timeline-filter="workshop" data-active-class="btn-primary" data-outline-class="btn-outline-primary" aria-label="Mostrar u ocultar talleres" aria-pressed="true" disabled>Taller</button>
+  {% endif %}
+</div>
+<p class="visually-hidden" data-timeline-status aria-live="polite"></p>
+
 {% assign timeline_date_values = "" %}
 {% for publication in story_publications %}
   {% if publication.fechaPublicacion %}
@@ -72,9 +108,13 @@ ads_enabled: false
     {% for publication in story_publications %}
       {% assign publication_date = publication.fechaPublicacion | date: "%Y-%m-%d" %}
       {% if publication.fechaPublicacion and publication_date == normalized_date %}
-        <li class="timeline-item timeline-item--story" data-timeline-item data-category="story">
+        {% capture fiction_category %}{% include categoria-ficcion.html palabras=publication.palabras %}{% endcapture %}
+        {% assign fiction_category = fiction_category | strip %}
+        {% if fiction_category == "" %}{% assign fiction_category = "sin-clasificar" %}{% endif %}
+        {% assign fiction_category_data = site.data.categorias_ficcion.rangos | where: "clave", fiction_category | first %}
+        <li class="timeline-item timeline-item--{{ fiction_category }}" data-timeline-item data-category="{{ fiction_category }}">
           <article class="timeline-card">
-            <span class="timeline-card__kind">{{ publication.tipoItem | split: " - " | first | default: "Cuento" | escape }}</span>
+            <span class="timeline-card__kind">{% if fiction_category_data %}{{ fiction_category_data.etiqueta }}{% else %}Extensión no registrada{% endif %}</span>
             <time class="timeline-card__date" datetime="{{ normalized_date }}">{{ publication.fechaPublicacion | date: "%d/%m/%Y" }}</time>
             <h2 class="timeline-card__title">{% include autor-publicacion-link.html story=publication %}</h2>
             {% if publication.nombreEditorial %}
@@ -105,19 +145,19 @@ ads_enabled: false
       {% assign study_date = study.fechaItem | date: "%Y-%m-%d" %}
       {% if study.fechaItem and study_date == normalized_date and study.nombreItem %}
         {% assign study_type = study.tipoItem | default: "Curso" | strip %}
-        {% assign normalized_type = study_type | downcase %}
-        {% if normalized_type contains "profesional" %}
-          {% assign study_category = "professional" %}
-        {% elsif normalized_type contains "certific" %}
-          {% assign study_category = "certificate" %}
-        {% elsif normalized_type contains "diplomado" or normalized_type contains "especialización" %}
-          {% assign study_category = "diploma" %}
-        {% else %}
-          {% assign study_category = "course" %}
-        {% endif %}
+        {% capture study_category %}{% include categoria-estudio.html tipo=study_type %}{% endcapture %}
+        {% assign study_category = study_category | strip %}
+        {% case study_category %}
+          {% when "professional" %}{% assign study_label = "Certificación profesional" %}
+          {% when "certificate" %}{% assign study_label = "Certificación" %}
+          {% when "diploma" %}{% assign study_label = "Diplomado" %}
+          {% when "specialization" %}{% assign study_label = "Programa de especialización" %}
+          {% when "workshop" %}{% assign study_label = "Taller" %}
+          {% else %}{% assign study_label = "Curso" %}
+        {% endcase %}
         <li class="timeline-item timeline-item--{{ study_category }}" data-timeline-item data-category="{{ study_category }}">
           <article class="timeline-card">
-            <span class="timeline-card__kind">{{ study_type | escape }}</span>
+            <span class="timeline-card__kind">{{ study_label | escape }}</span>
             <time class="timeline-card__date" datetime="{{ normalized_date }}">{{ study.fechaItem | date: "%d/%m/%Y" }}</time>
             <h2 class="timeline-card__title">
               {% if study.urlItem contains "://" %}

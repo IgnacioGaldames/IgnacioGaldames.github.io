@@ -3,6 +3,7 @@ layout: cuento
 title: Te encontraré en el siguiente otoño
 nombreItem: Te encontraré en el siguiente otoño
 tipoItem: Ficción Corta
+palabras:
 en_libros: [corceles_rojos]
 nombreEditorial: Speedwagon Media Works
 fechaPublicacion: 2025/07/09

@@ -6,8 +6,14 @@ permalink: /iagaldames/
 
 # I.A. Galdames
 
-<img class="img-fluid shadow rounded" src="{{site.author_image_path}}" alt="{{ site.author_name }}">
-{{ site.description | safeHTML}}
+<div class="row g-4 align-items-center" id="author-profile-intro">
+	<div class="col-12 col-md-4 text-center">
+		<img class="img-fluid shadow rounded" src="{{ site.author_image_path }}" alt="{{ site.author_name }}">
+	</div>
+	<div class="col-12 col-md-8">
+		{{ site.description | markdownify }}
+	</div>
+</div>
 ## Mis Cursos
 
 He tomado diferentes cursos, talleres y certificaciones.
@@ -33,9 +39,11 @@ He publicado los siguientes cuentos en diversas revistas y antologías:
 <ul>
 	{% for miItem in cuentosOrdenados %}
 		{% if miItem.nombreItem %}
-			{% assign tipoFiccion = miItem.tipoItem | split: " - " | first %}
+			{% capture categoriaFiccion %}{% include categoria-ficcion.html palabras=miItem.palabras %}{% endcapture %}
+			{% assign categoriaFiccion = categoriaFiccion | strip %}
+			{% assign categoriaFiccionData = site.data.categorias_ficcion.rangos | where: "clave", categoriaFiccion | first %}
 			<li>
-				<b>{{ tipoFiccion }}:</b>
+				<b>{% if categoriaFiccionData %}{{ categoriaFiccionData.etiqueta }}{% else %}Extensión no registrada{% endif %}:</b>
 				{% include autor-publicacion-link.html story=miItem %},
 				publicado en
 				{% if miItem.urlItem %}<cite><a href="{{ miItem.urlItem | escape }}" target="_blank" rel="noopener noreferrer">{{ miItem.nombreEditorial | escape }}<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></cite>{% else %}<cite>{{ miItem.nombreEditorial | escape }}</cite>{% endif %}
@@ -47,7 +55,7 @@ He publicado los siguientes cuentos en diversas revistas y antologías:
 
 ### Revistas donde he publicado
 
-Medios únicos, ordenados por su primera publicación registrada; cada título conserva su fecha y su medio original:
+Revistas, antologías y fanzines en los que he publicado:
 
 {% assign mediosAdicionales = site.data.mis_publicaciones.medios_adicionales %}
 {% assign mediosDelAutor = site.data.mis_publicaciones.medios %}

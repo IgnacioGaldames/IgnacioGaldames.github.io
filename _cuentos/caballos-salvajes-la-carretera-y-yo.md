@@ -3,6 +3,7 @@ layout: cuento
 title: Caballos salvajes, la carretera y yo
 nombreItem: Caballos salvajes, la carretera y yo
 tipoItem: Ficción Corta
+palabras:
 en_libros: [corceles_rojos]
 nombreEditorial: Speedwagon Media Works
 fechaPublicacion: 2025/07/09

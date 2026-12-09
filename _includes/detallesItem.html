@@ -1,5 +1,10 @@
 <div class="card-body border-top border-light-subtle" id="detallesItem">
-  {% if book.tipoItem %}
+  {% if book.layout == "cuento" %}
+  {% capture categoria_ficcion %}{% include categoria-ficcion.html palabras=book.palabras %}{% endcapture %}
+  {% assign categoria_ficcion = categoria_ficcion | strip %}
+  {% assign categoria_ficcion_data = site.data.categorias_ficcion.rangos | where: "clave", categoria_ficcion | first %}
+  <h6 class="mb-1">Clasificación por extensión: <span class="fw-bold">{% if categoria_ficcion_data %}{{ categoria_ficcion_data.etiqueta }}{% else %}Extensión no registrada{% endif %}</span></h6>
+  {% elsif book.tipoItem %}
   <h6 class="mb-1">Tipo: <span class="fw-bold">{{ book.tipoItem }}</span></h6>
   {% endif %}
   {% if book.nombreEditorial %}

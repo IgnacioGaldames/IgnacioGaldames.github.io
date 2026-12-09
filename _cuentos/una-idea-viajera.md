@@ -11,7 +11,7 @@ nombreColeccion:
 fechaPublicacion: 2023/08/02
 portadaItem:
 descripcionItem: 
-palabras: 
+palabras: 1545
 paginas:
 asin:
 isbn:

@@ -9,7 +9,7 @@ nombreColeccion:
 fechaPublicacion: 2025/05/01
 portadaItem:
 descripcionItem: 
-palabras: 
+palabras: 2547
 paginas:
 asin:
 isbn:

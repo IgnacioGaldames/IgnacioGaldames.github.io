@@ -3,12 +3,8 @@ layout: null
 ---
 # {{ site.title | default: "I.A. Galdames" }} - {{ site.subtitle | default: "Autor de Ciencia Ficción y Cyberpunk" }}
 
-> {{ site.description | strip_html | strip_newlines }}
-
 ## Sobre el autor
-Es un desarrollador web autodidacta e ingeniero de sistemas en una compañía de retail. Sus escritos exploran la soledad, el aislamiento, la percepción temporal y el existencialismo posthumanista, con fuertes inspiraciones del expresionismo alemán, el género *neo-noir* y el *cyberpunk*. 
-
-Posee certificaciones en Escritura Creativa de Videojuegos por University of British Columbia (UBC), un Diplomado en Storytelling y fue alumno en escritura creativa de Brandon Sanderson.
+{{ site.description | strip_html }}
 
 ## Obras Principales (Libros y Antologías)
 {% assign librosOrdenados = site.libros | sort: "fechaPublicacion" | reverse %}

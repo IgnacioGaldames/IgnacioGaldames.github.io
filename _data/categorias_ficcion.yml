@@ -1,0 +1,26 @@
+# `palabras` in each `_cuentos` document is the only source; blank counts stay unclassified.
+rangos:
+  - clave: ficcion-flash
+    etiqueta: Ficción flash
+    minimo: 100
+    maximo: 1000
+    limite: 100–1.000
+  - clave: ficcion-corta
+    etiqueta: Ficción corta
+    minimo: 1001
+    maximo: 7499
+    limite: 1.001–7.499
+  - clave: noveleta
+    etiqueta: Noveleta
+    minimo: 7500
+    maximo: 17500
+    limite: 7.500–17.500
+  - clave: novela-corta
+    etiqueta: Novela corta
+    minimo: 17501
+    maximo: 40000
+    limite: 17.501–40.000
+  - clave: novela
+    etiqueta: Novela
+    minimo: 40001
+    limite: 40.001 o más

@@ -1,0 +1,14 @@
+{%- assign study_type = include.tipo | default: "" | strip | downcase -%}
+{%- if study_type contains "profesional" -%}
+  professional
+{%- elsif study_type contains "certific" -%}
+  certificate
+{%- elsif study_type contains "diplomado" -%}
+  diploma
+{%- elsif study_type contains "especialización" or study_type contains "especializacion" -%}
+  specialization
+{%- elsif study_type contains "taller" -%}
+  workshop
+{%- else -%}
+  course
+{%- endif -%}
