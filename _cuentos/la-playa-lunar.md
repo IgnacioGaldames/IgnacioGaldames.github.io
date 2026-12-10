@@ -21,7 +21,7 @@ isbn13:
 alto:
 ancho:
 peso:
-urlItem: https://elojodeuk.com/2023/11/30/la-playa-lunar/
+urlItem:
 urlGoodreads:
 urlTerceraFundacion:
 urlAmazon:

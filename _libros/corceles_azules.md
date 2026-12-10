@@ -33,7 +33,7 @@ adobeAero: https://adobeaero.app.link/5lYh5UF8hNb
 postAsociado:
 itemDestacado: true
 ---
-<div class="container py-3 my-3">
+<div class="container pb-3 mb-3">
   <div class="row">
     <div class="col-12">
     

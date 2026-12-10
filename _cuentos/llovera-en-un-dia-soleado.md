@@ -21,7 +21,7 @@ isbn13:
 alto:
 ancho:
 peso:
-urlItem: https://issuu.com/anapoyesis/docs/guerra
+urlItem:
 urlGoodreads:
 urlTerceraFundacion:
 urlAmazon:

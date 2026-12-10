@@ -11,7 +11,9 @@ nombreSello:
 nombreColeccion:
 fechaPublicacion: 2023/01/01
 portadaItem:
-descripcionItem: 
+descripcionItem: Una estudiante fabrica estimulantes para sostener a su hermana en coma y busca una fórmula que la ayude a despertar.
+seo_description: Una estudiante fabrica nootrópicos para mantener a su hermana en coma y busca una fórmula que la despierte, mientras lidia con la culpa y el mercado ilegal.
+last_modified_at: 2026-12-09
 palabras: 1199
 paginas:
 asin:
@@ -38,13 +40,10 @@ itemDestacado: false
 ---
 ---
 
-**"Todos tus malditos caballos subiendo al cielo"** es un relato de ciencia ficción cyberpunk escrito por el autor chileno **Ignacio Galdames** (I.A. Galdames). Formando parte de la antología *[Corceles Azules](/libros/corceles_azules.html)*, Un intenso relato de bio-hacking y desesperación, donde un químico clandestino intenta revertir sus errores experimentando en los bajos fondos.
+**"Todos tus malditos caballos subiendo al cielo"** es un cuento de ciencia ficción de I.A. Galdames publicado originalmente en Espejo Humeante. La edición incluida en *[Corceles Azules](/libros/corceles_azules.html)* se presenta por separado.
 
 ### Sinopsis y Temáticas
 
-Los temas centrales de esta obra exploran los rincones más oscuros del **cyberpunk latinoamericano**:
-- **Bio-Hacking y Química Clandestina**: El diseño y destilación de drogas sintéticas de vanguardia (NeoCafeína V) en laboratorios improvisados.
-- **Culpa y Redención**: La obsesión de un científico dispuesto a todo por despertar a su hermana de un coma provocado por sus propios errores.
-- **Tragedia Familiar**: El contraste entre el frío mundo de la experimentación cyberpunk y el anhelo de recuperar un pasado feliz.
+La narradora, una estudiante, busca sostener a su hermana Natalia, que permanece en coma, mediante una fórmula de NeoCafeína IV. Para financiar sus experimentos vende nootrópicos y se adentra en conflictos con la universidad y el mercado ilegal. En esta versión, el relato termina con Natalia soñando con caballos, sin que despierte del coma.
 
-A través de **"Todos tus malditos caballos subiendo al cielo"**, Ignacio Galdames consolida su visión literaria, fusionando los tropos clásicos del cyberpunk con problemáticas sociales y culturales propias de Chile y Latinoamérica.
+El cuento aborda el costo de la atención médica, la experimentación con drogas, la culpa y los límites a los que una persona puede llegar para ayudar a su familia.

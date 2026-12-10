@@ -10,7 +10,10 @@ nombreSello:
 nombreColeccion:
 fechaPublicacion: 2024/10/05
 portadaItem:
-descripcionItem: 
+seo_title: El precio de cada despedida | Weird Review | I.A. Galdames
+descripcionItem: En un cementerio de lápidas digitales, un anciano roba un billete para volver a ver a su hija fallecida, aunque sea con anuncios.
+seo_description: En el Día de los Muertos, un anciano roba dinero en un cementerio para acceder a la copia digital de su hija y acepta verla a través de publicidad.
+last_modified_at: 2026-12-09
 palabras: 251
 paginas:
 asin:
@@ -36,13 +39,10 @@ itemDestacado: false
 ---
 ---
 
-**"El precio de cada despedida"** es un relato de ciencia ficción cyberpunk escrito por el autor chileno **Ignacio Galdames** (I.A. Galdames). Formando parte de la antología *[Corceles Rojos](/libros/corceles_rojos.html)*, Un inmersivo recorrido nocturno por una ciudad ahogada en luces de neón, lluvia y desesperación alcohólica.
+**"El precio de cada despedida"** es un cuento de ficción especulativa de I.A. Galdames publicado originalmente en Weird Review. La versión incluida en *[Corceles Rojos](/libros/corceles_rojos.html)* amplía el relato y cambia al protagonista: allí la historia sigue a una mujer, mientras esta edición breve sigue a un hombre mayor.
 
 ### Sinopsis y Temáticas
 
-Los temas centrales de esta obra exploran los rincones más oscuros del **cyberpunk latinoamericano**:
-- **Pobreza y Marginalidad**: Robos de supervivencia en bares oscuros y el choque violento en las calles.
-- **Hiperestimulación**: Pantallas gigantes omnipresentes que transmiten datos ambientales y publicidad implacable.
-- **Estética Neo-Noir**: La clásicas atmósferas de lluvia, láseres corporativos y grúas de construcción trabajando a medianoche.
+Durante el Día de los Muertos, un hombre mayor recorre un cementerio donde las familias conversan con copias digitales de sus difuntos. Tras robar un billete a una anciana, intenta usarlo para activar la lápida de su hija; cuando el sistema rechaza el pago, acepta la versión con publicidad.
 
-A través de **"El precio de cada despedida"**, Ignacio Galdames consolida su visión literaria, fusionando los tropos clásicos del cyberpunk con problemáticas sociales y culturales propias de Chile y Latinoamérica.
+El cuento explora el duelo, la pobreza, la memoria digital y la conversión del recuerdo en un servicio comercial. En esta versión breve, la hija aparece en pantalla con un vestido rojo y una lata de bebida en la mano.

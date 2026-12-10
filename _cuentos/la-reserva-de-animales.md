@@ -11,7 +11,10 @@ nombreSello:
 nombreColeccion:
 fechaPublicacion: 2022/11/02
 portadaItem:
-descripcionItem: 
+seo_title: La reserva de animales | Revista Axioma | I.A. Galdames
+descripcionItem: Ernesto se infiltra en una reserva de animales modificados para capturar un pez que podría saldar su deuda y proteger a su hijo de un prestamista.
+seo_description: Ernesto se infiltra en una reserva de animales modificados para capturar un pez que podría saldar su deuda y proteger a su hijo de un prestamista.
+last_modified_at: 2026-12-09
 palabras: 666
 paginas:
 asin:
@@ -38,13 +41,10 @@ itemDestacado: false
 ---
 ---
 
-**"La reserva de animales"** es un relato de ciencia ficción cyberpunk escrito por el autor chileno **Ignacio Galdames** (I.A. Galdames). Formando parte de la antología *[Corceles Rojos](/libros/corceles_rojos.html)*, Un oscuro vistazo a los bares de los márgenes donde la pobreza, los implantes baratos y las plagas bio-diseñadas conviven en la sombra.
+**"La reserva de animales"** es un cuento de ciencia ficción de I.A. Galdames publicado originalmente en Revista Axioma. La edición incluida en *[Corceles Rojos](/libros/corceles_rojos.html)* se presenta por separado.
 
 ### Sinopsis y Temáticas
 
-Los temas centrales de esta obra exploran los rincones más oscuros del **cyberpunk latinoamericano**:
-- **Cibernética de Bajo Costo**: Brazos robóticos básicos y oxidados, mostrando la precariedad del transhumanismo para los pobres.
-- **Plagas Mutadas**: Ratas sin pelo y alteraciones genéticas que invaden los escasos espacios rurales (Cuesta La Dormida).
-- **Automatización Dron**: Cajas fuertes de drones corporativos aparcados junto a comunidades desoladas y miserables.
+Amenazado por un prestamista y desesperado por proteger a su hijo, Ernesto acepta capturar un pez modificado genéticamente dentro de una reserva aislada. Al internarse en el lugar encuentra un ecosistema de experimentos abandonados; la criatura que lo ataca y los peces de la reserva ponen fin a su búsqueda.
 
-A través de **"La reserva de animales"**, Ignacio Galdames consolida su visión literaria, fusionando los tropos clásicos del cyberpunk con problemáticas sociales y culturales propias de Chile y Latinoamérica.
+El cuento trata la pobreza, la explotación de la desesperación, la ingeniería genética sin control y las consecuencias ecológicas de abandonar animales modificados en un ecosistema.

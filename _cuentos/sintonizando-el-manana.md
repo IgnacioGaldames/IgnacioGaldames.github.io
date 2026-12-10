@@ -29,7 +29,7 @@ playlistSpotify:
 playlistAmazonMusicSrc: 
 playlistAmazonMusicId: 
 adobeAero: 
-postAsociado: noticias/lanzamientos/2025/06/09/sintonizando-el-mañana
+postAsociado: noticias/lanzamientos/2025/06/09/sintonizando-el-mañana.html
 
 itemDestacado: false
 

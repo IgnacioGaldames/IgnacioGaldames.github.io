@@ -10,7 +10,9 @@ nombreSello:
 nombreColeccion:
 fechaPublicacion: 2023/08/28
 portadaItem:
-descripcionItem: 
+descripcionItem: Un adolescente se refugia en la realidad virtual e intenta hackear un androide de La Isla para escapar de la vida que siente no poder cambiar.
+seo_description: Un adolescente aislado se refugia en la realidad virtual y trata de hackear un androide de La Isla para escapar de la vida precaria que siente no poder cambiar.
+last_modified_at: 2026-12-09
 palabras: 2217
 paginas:
 asin:
@@ -36,13 +38,10 @@ itemDestacado: false
 ---
 ---
 
-**"En marcha, seguramente hacia alguna parte"** es un relato de ciencia ficción cyberpunk escrito por el autor chileno **Ignacio Galdames** (I.A. Galdames). Formando parte de la antología *[Corceles Azules](/libros/corceles_azules.html)*, Un trepidante relato de hackeo callejero, persecuciones bajo la lluvia de neón y la cruda realidad de los bajos fondos de Neo Extremadura.
+**"En marcha, seguramente hacia alguna parte"** es un cuento de ciencia ficción de I.A. Galdames publicado originalmente en la Revista Iguales. La edición incluida en *[Corceles Azules](/libros/corceles_azules.html)* se presenta por separado.
 
 ### Sinopsis y Temáticas
 
-Los temas centrales de esta obra exploran los rincones más oscuros del **cyberpunk latinoamericano**:
-- **Cibercrimen y Hackeo**: La lucha por vulnerar los sistemas de seguridad más avanzados en un entorno hostil.
-- **Estética Neo-Noir**: Lluvia ácida, chaquetas de cuero iluminadas y la opresión de las corporaciones en las madrugadas.
-- **El proletariado tecnológico**: Trabajadores de astilleros espaciales cruzándose con hackers y fuerzas de seguridad corporativa.
+Un adolescente de un barrio empobrecido se refugia en la realidad virtual y sueña con la vida que observa en La Isla. Tras ser expulsado de la escuela y quedar aislado, intenta hackear un androide para regresar a ese mundo; la decisión expone su adicción, la desigualdad y la distancia entre sus expectativas y su entorno.
 
-A través de **"En marcha, seguramente hacia alguna parte"**, Ignacio Galdames consolida su visión literaria, fusionando los tropos clásicos del cyberpunk con problemáticas sociales y culturales propias de Chile y Latinoamérica.
+El cuento aborda la adicción a la realidad virtual, la desigualdad de oportunidades, la soledad adolescente y la búsqueda de pertenencia.

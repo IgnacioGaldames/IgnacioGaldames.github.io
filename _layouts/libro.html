@@ -34,8 +34,8 @@ layout: page-sidebar-bottom
 		| where_exp: "item", "item.edicion_libro == true"
 		| sort: "orden_en_libro" %}
 	{% if cuentos_del_libro.size > 0 %}
-		<article class="row my-5">
-			<div class="col-12">
+		<article class="row mt-5 mb-0 pb-3">
+			<div class="col-12 px-0">
 				<h2 id="cuentos-incluidos">Cuentos incluidos en {{ page.nombreItem }}</h2>
 				<div class="list-group">
 					{% for cuento in cuentos_del_libro %}
@@ -49,7 +49,7 @@ layout: page-sidebar-bottom
 	{% endif %}
 
 	{% if content != "" or page.adobeAero or page.playlistSpotify or page.playlistAmazonMusicSrc %}
-	<article class="row my-5" id="Contenido">
+	<article class="row mt-0 mb-5" id="Contenido">
 		<div class="col-12">
 			{{ content }}
 		</div>

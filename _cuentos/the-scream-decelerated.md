@@ -12,7 +12,9 @@ nombreSello:
 nombreColeccion:
 fechaPublicacion: 2019/09/19
 portadaItem:
-descripcionItem: 
+descripcionItem: Un veterano de guerra vive el tiempo a cámara lenta tras una intervención neurológica y busca una forma de recuperar la normalidad.
+seo_description: Un veterano de guerra percibe el mundo a cámara lenta tras una intervención neurológica y busca recuperar la normalidad mientras recuerda su campaña militar.
+last_modified_at: 2026-12-09
 palabras: 
 paginas:
 asin:
@@ -37,15 +39,10 @@ postAsociado:
 itemDestacado: false
 ---
 
-**"El grito desacelerado"** es una visceral historia de ciencia ficción militar y cyberpunk creada por el autor chileno **Ignacio Galdames** (I.A. Galdames). Formando parte de la antología *[Corceles Azules](/libros/corceles_azules.html)*, este relato aborda los traumas de la guerra, la modificación tecnológica extrema y sus consecuencias devastadoras en la mente humana.
+**"The Scream Decelerated"** es un cuento de ciencia ficción de I.A. Galdames publicado originalmente en la antología *Neon Dreams and Nightmares*. Su versión en español, incluida en *[Corceles Azules](/libros/corceles_azules.html)*, está enlazada por separado.
 
 ### Sinopsis y Temáticas
 
-El relato sigue a Edvardo, un veterano de guerra severamente modificado que, a causa de sus implantes cibernéticos militares, experimenta el paso del tiempo de forma alterada. Relegado a los oscuros y decadentes márgenes de Santiago de Neo Extremadura, el protagonista enfrenta sus demonios internos mientras sufre la disociación entre la realidad cronológica y su experiencia temporal ralentizada y fragmentada.
+Edvardo, un veterano de guerra, percibe el mundo a una lentitud insoportable tras una intervención neurológica militar. Mientras busca recuperar una percepción cercana a la de los demás, los recuerdos de la campaña revelan el costo humano de esa tecnología.
 
-Los temas centrales de esta obra exploran los rincones más oscuros del **cyberpunk latinoamericano**:
-- **Trastorno de Estrés Postraumático (TEPT) cibernético**: Las secuelas imborrables de una guerra corporativa y cómo las mejoras biónicas pueden volverse en contra de la psicología del soldado.
-- **Alteración de la percepción del tiempo**: El impacto existencial de vivir a una velocidad cognitiva diferente a la del resto de la sociedad.
-- **Decadencia y transhumanismo bélico**: La deshumanización que sufren los peones de las guerras tecnológicas cuando son descartados en una urbe implacable.
-
-A través de **"El grito desacelerado"**, Ignacio Galdames consolida su reputación literaria en el género *Neo-noir* y *cyberpunk*, entregando un retrato crudo sobre las heridas invisibles de un futuro hipertecnológico.
+El cuento aborda el trauma de guerra, la discapacidad, la desigualdad urbana y la distancia entre observar una injusticia y poder intervenir en ella.
