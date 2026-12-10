@@ -163,7 +163,7 @@ ads_enabled: false
               {% if study.urlItem contains "://" %}
                 <a href="{{ study.urlItem | escape }}" target="_blank" rel="noopener noreferrer">{{ study.nombreItem | strip | escape }}<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
               {% elsif study.urlItem %}
-                <a href="{{ study.urlItem | relative_url }}">{{ study.nombreItem | strip | escape }}</a>
+                <a href="{{ study.urlItem | relative_url }}" target="_blank" rel="noopener noreferrer">{{ study.nombreItem | strip | escape }}<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
               {% else %}
                 {{ study.nombreItem | strip | escape }}
               {% endif %}
