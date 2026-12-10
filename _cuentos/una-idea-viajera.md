@@ -4,6 +4,7 @@ title: Una idea viajera (versión Espejo)
 nombreItem: Una idea viajera
 tipoItem: Ficción Corta
 en_libros: [corceles_azules]
+book_version_slug: azules-una-idea-viajera
 
 nombreEditorial: Espejo Humeante
 nombreSello:

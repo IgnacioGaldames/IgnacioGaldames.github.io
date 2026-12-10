@@ -3,21 +3,25 @@ layout: cuento
 title: Caballos salvajes, la carretera y yo
 nombreItem: Caballos salvajes, la carretera y yo
 tipoItem: Ficción Corta
-palabras:
+permalink: /libros/corceles-rojos/caballos-salvajes-la-carretera-y-yo/
+edicion_libro: true
+mostrar_en_cuentos: false
 en_libros: [corceles_rojos]
+orden_en_libro: 11
 nombreEditorial: Speedwagon Media Works
 fechaPublicacion: 2025/07/09
+palabras: 5313
 urlItem: 
 itemDestacado: false
+descripcionItem: Una camionera divorciada debe decidir entre cumplir con su trabajo en la carretera y atender las necesidades de su familia.
+seo_description: Una camionera divorciada enfrenta el dilema entre continuar su trabajo en la carretera y estar presente para su familia.
+keywords: [ciencia ficción, cyberpunk, trabajo, familia, carretera]
 ---
 
-**"Caballos salvajes, la carretera y yo"** es un relato de ciencia ficción cyberpunk escrito por el autor chileno **Ignacio Galdames** (I.A. Galdames). Formando parte de la antología *[Corceles Rojos](/libros/corceles_rojos.html)*, Un frenético recorrido urbano donde la ira y las modificaciones biomecánicas se apoderan del asfalto.
+### Sinopsis
 
-### Sinopsis y Temáticas
+Una camionera divorciada atraviesa la carretera mientras intenta responder a las demandas de su trabajo y de su familia. La decisión entre seguir adelante o detenerse tiene consecuencias que no se resuelven con tecnología ni velocidad.
 
-Los temas centrales de esta obra exploran los rincones más oscuros del **cyberpunk latinoamericano**:
-- **Aumentos Biomecánicos**: Fuerza sobrehumana y agilidad en un entorno urbano hostil.
-- **Alienación y Furia**: La respuesta violenta a la opresión de las megaciudades y la marginalización.
-- **Estética Road-Punk**: Una huida implacable saltando sobre vehículos y destruyendo propiedad corporativa.
+### Temáticas
 
-A través de **"Caballos salvajes, la carretera y yo"**, Ignacio Galdames consolida su visión literaria, fusionando los tropos clásicos del cyberpunk con problemáticas sociales y culturales propias de Chile y Latinoamérica.
+El relato aborda la precariedad y las exigencias del trabajo, la crianza después de una separación y el conflicto entre las obligaciones profesionales y los vínculos familiares.

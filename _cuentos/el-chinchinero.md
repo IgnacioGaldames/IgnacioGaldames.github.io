@@ -4,6 +4,7 @@ title: El Chinchinero (versión espejo humeante)
 nombreItem: El Chinchinero
 tipoItem: Ficción Corta
 en_libros: [corceles_azules]
+book_version_slug: azules-el-chinchinero
 nombreEditorial: Espejo Humeante
 nombreSello:
 nombreColeccion:

@@ -47,6 +47,34 @@ layout: page-sidebar-bottom
 			{% include playlists.html %}
 		</article>
 		{% endif %}
+		{% assign version_libro = nil %}
+		{% assign cuento_original = nil %}
+		{% if page.book_version_slug %}
+			{% assign version_libro = site.cuentos | where: "slug", page.book_version_slug | first %}
+		{% endif %}
+		{% if page.original_story %}
+			{% assign cuento_original = site.cuentos | where: "slug", page.original_story | first %}
+		{% endif %}
+		{% if version_libro or cuento_original %}
+		<article class="row my-5">
+			<div class="col-12">
+				<h2>Versiones de este cuento</h2>
+				<div class="d-flex flex-wrap gap-2 mt-3">
+					{% if version_libro %}
+						{% assign libro_version = site.libros | where: "slug", version_libro.en_libros.first | first %}
+						<a href="{{ version_libro.url }}" class="btn btn-primary">
+							Leer la versión de {{ libro_version.nombreItem | default: "la edición en libro" }}
+						</a>
+					{% endif %}
+					{% if cuento_original %}
+						<a href="{{ cuento_original.url }}" class="btn btn-secondary">
+							{{ page.original_link_label | default: "Leer la versión original" }}
+						</a>
+					{% endif %}
+				</div>
+			</div>
+		</article>
+		{% endif %}
 		{% if page.en_libros %}
 		<article class="row my-5">
 			<div class="col-12">

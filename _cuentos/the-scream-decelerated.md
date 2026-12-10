@@ -4,6 +4,8 @@ title: The scream decelerated
 nombreItem: The scream decelerated
 tipoItem: Ficción Corta
 en_libros: [corceles_azules]
+mostrar_en_cuentos: false
+book_version_slug: azules-el-grito-desacelerado
     
 nombreEditorial: Neon Dreams and Nightmares
 nombreSello:

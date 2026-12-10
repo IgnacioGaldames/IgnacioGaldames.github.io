@@ -28,29 +28,26 @@ layout: page-sidebar-bottom
 		</div>
 	</div>
 </div>
-<article class="row my-5" id="Contenido">
-	<div class="col-12">
-		{{ content }}
-	</div>
-</article>
-
 <div class="container">
-		{% if cuentos_del_libro.size > 0 %}
+	{% assign cuentos_del_libro = site.cuentos
+		| where_exp: "item", "item.en_libros contains page.slug"
+		| where_exp: "item", "item.edicion_libro == true"
+		| sort: "orden_en_libro" %}
+	{% if cuentos_del_libro.size > 0 %}
 		<article class="row my-5">
 			<div class="col-12">
-				<h2>Cuentos incluidos</h2>
+				<h2 id="cuentos-incluidos">Cuentos incluidos en {{ page.nombreItem }}</h2>
 				<div class="list-group">
 					{% for cuento in cuentos_del_libro %}
-					<a href="{{ cuento.url }}" class="list-group-item list-group-item-action bg-dark-subtle">{{ cuento.nombreItem
-						}}</a>
+					<a href="{{ cuento.url }}" class="list-group-item list-group-item-action bg-dark-subtle">
+						{{ cuento.nombreItem }}
+					</a>
 					{% endfor %}
 				</div>
 			</div>
 		</article>
-		{% endif %}
-	{% assign cuentos_del_libro = site.cuentos | where_exp: "item", "item.en_libros contains page.slug" %}
+	{% endif %}
 
-	{% assign content = post.content | strip_newlines %}
 	{% if content != "" or page.adobeAero or page.playlistSpotify or page.playlistAmazonMusicSrc %}
 	<article class="row my-5" id="Contenido">
 		<div class="col-12">

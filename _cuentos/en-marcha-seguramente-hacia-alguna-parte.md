@@ -4,6 +4,7 @@ title: En marcha, seguramente hacia alguna parte (versión Iguales)
 nombreItem: En marcha, seguramente hacia alguna parte
 tipoItem: Ficción Corta
 en_libros: [corceles_azules]
+book_version_slug: azules-en-marcha-seguramente-hacia-alguna-parte
 nombreEditorial: Revista Iguales
 nombreSello:
 nombreColeccion:

@@ -4,6 +4,7 @@ title: El último Nivel (versión Omicrón)
 nombreItem: El último Nivel
 tipoItem: Ficción Corta
 en_libros: [corceles_azules]
+book_version_slug: azules-el-ultimo-nivel
 nombreEditorial: Teoría Omicron
 nombreSello:
 nombreColeccion:

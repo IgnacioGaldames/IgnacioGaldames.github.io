@@ -4,6 +4,7 @@ title: La reserva de animales
 nombreItem: La reserva de animales
 tipoItem: Ficción Corta
 en_libros: [corceles_rojos]
+book_version_slug: rojos-la-reserva-de-animales
 
 nombreEditorial: Revista Axioma
 nombreSello:

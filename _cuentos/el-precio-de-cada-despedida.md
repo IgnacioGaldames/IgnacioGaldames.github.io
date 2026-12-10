@@ -4,6 +4,7 @@ title: El precio de cada despedida
 nombreItem: El precio de cada despedida
 tipoItem: Ficción Flash - Fanzine
 en_libros: [corceles_rojos]
+book_version_slug: rojos-el-precio-de-cada-despedida
 nombreEditorial: Weird Review
 nombreSello:
 nombreColeccion:

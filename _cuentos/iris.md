@@ -4,6 +4,8 @@ title: Iris
 nombreItem: Iris
 tipoItem: Ficción Corta
 en_libros: [corceles_azules]
+mostrar_en_cuentos: false
+book_version_slug: azules-iris
     
 nombreEditorial: Neon Dreams and Nightmares
 nombreSello:

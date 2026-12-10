@@ -174,8 +174,8 @@
   {% elsif page.fechaItem %}
   "datePublished": "{{ page.fechaItem | replace: '/', '-' }}",
   {% endif %}
-  {% if page.Palabras and page.Palabras != "" %}
-  "wordCount": {{ page.Palabras }},
+  {% if page.palabras and page.palabras != "" and page.edicion_libro != true %}
+  "wordCount": {{ page.palabras }},
   {% endif %}
   {% if page.institucionItem and page.institucionItem != "" %}
   "publisher": {

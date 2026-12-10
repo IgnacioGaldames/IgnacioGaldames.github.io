@@ -3,21 +3,25 @@ layout: cuento
 title: Hacia el norte
 nombreItem: Hacia el norte
 tipoItem: Ficción Corta
-palabras:
+permalink: /libros/corceles-rojos/hacia-el-norte/
+edicion_libro: true
+mostrar_en_cuentos: false
 en_libros: [corceles_rojos]
+orden_en_libro: 2
 nombreEditorial: Speedwagon Media Works
 fechaPublicacion: 2025/07/09
+palabras: 4432
 urlItem: 
 itemDestacado: false
+descripcionItem: Una misión en el norte revela el costo humano de la guerra por recursos y de las decisiones guiadas por intereses corporativos.
+seo_description: En el norte de Chile, una misión militar enfrenta a sus participantes con la guerra por los recursos y con el costo humano de sus órdenes.
+keywords: [ciencia ficción, guerra, minería, norte de Chile, corporaciones]
 ---
 
-**"Hacia el norte"** es un relato de ciencia ficción cyberpunk escrito por el autor chileno **Ignacio Galdames** (I.A. Galdames). Formando parte de la antología *[Corceles Rojos](/libros/corceles_rojos.html)*, Una cruda crítica a los seguros corporativos y las guerras por recursos a través de la pérdida familiar en el desierto atacameño.
+### Sinopsis
 
-### Sinopsis y Temáticas
+En medio de un conflicto por los recursos del norte, una decisión militar obliga a los personajes a medir la supervivencia propia frente a la vida de quienes quedan atrapados en la guerra.
 
-Los temas centrales de esta obra exploran los rincones más oscuros del **cyberpunk latinoamericano**:
-- **Guerras Corporativas**: Conflictos fronterizos (tanques bolivianos) motivados por la extracción de recursos y auspiciados por megacorporaciones.
-- **Valor de la Vida Humana**: Aseguradoras que calculan si es más barato dejar morir a un minero que pagar su rescate.
-- **Ciclo de Explotación**: El hijo que se vuelve ejecutivo para sobrevivir al sistema que asesinó a su padre.
+### Temáticas
 
-A través de **"Hacia el norte"**, Ignacio Galdames consolida su visión literaria, fusionando los tropos clásicos del cyberpunk con problemáticas sociales y culturales propias de Chile y Latinoamérica.
+La historia aborda la explotación de recursos, la violencia fronteriza, la lealtad familiar y la forma en que las decisiones corporativas y militares trasladan sus costos a la población.

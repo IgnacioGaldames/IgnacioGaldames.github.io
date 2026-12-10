@@ -4,6 +4,7 @@ title: Todos tus malditos caballos subiendo al cielo (versión espejo humeante)
 nombreItem: Todos tus malditos caballos subiendo al cielo
 tipoItem: Ficción Corta
 en_libros: [corceles_azules]
+book_version_slug: azules-todos-tus-malditos-caballos-subiendo-al-cielo
 
 nombreEditorial: Espejo Humeante
 nombreSello:

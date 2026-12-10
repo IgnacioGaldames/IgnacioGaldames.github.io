@@ -14,7 +14,10 @@
       {% else %}
       <li class="list-group-item rounded">No hay libros disponibles.</li>
       {% endif %}
-      {% assign publicacionesOrdenadas = site.cuentos | sort: "fechaItem" | reverse %}
+      {% assign cuentos_publicos = site.cuentos
+        | where_exp: "item", "item.mostrar_en_cuentos != false"
+        | where_exp: "item", "item.nombreEditorial != 'Speedwagon Media Works'" %}
+      {% assign publicacionesOrdenadas = cuentos_publicos | sort: "fechaPublicacion" | reverse %}
       {% assign ultimaPublicacion = publicacionesOrdenadas | first %}
       {% if ultimaPublicacion %}
       <li class="list-group-item rounded">

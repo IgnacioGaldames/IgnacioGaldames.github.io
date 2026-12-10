@@ -4,6 +4,7 @@ title: lloverá en un día soleado (versión anapoyesis)
 nombreItem: lloverá en un día soleado
 tipoItem: Ficción Corta
 en_libros: [corceles_azules]
+book_version_slug: azules-llovera-en-un-dia-soleado
 
 nombreEditorial: Anapoyesis
 nombreSello:

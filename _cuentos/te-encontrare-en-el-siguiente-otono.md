@@ -3,21 +3,25 @@ layout: cuento
 title: Te encontraré en el siguiente otoño
 nombreItem: Te encontraré en el siguiente otoño
 tipoItem: Ficción Corta
-palabras:
+permalink: /libros/corceles-rojos/te-encontrare-en-el-siguiente-otono/
+edicion_libro: true
+mostrar_en_cuentos: false
 en_libros: [corceles_rojos]
+orden_en_libro: 10
 nombreEditorial: Speedwagon Media Works
 fechaPublicacion: 2025/07/09
+palabras: 4306
 urlItem: 
 itemDestacado: false
+descripcionItem: Un vendedor de comida tradicional atraviesa una ciudad transformada mientras espera reencontrarse con alguien importante.
+seo_description: En una ciudad cyberpunk que cambia alrededor de él, un vendedor de comida tradicional sostiene la esperanza de volver a encontrar a alguien.
+keywords: [ciencia ficción, cyberpunk, memoria, ciudad, esperanza]
 ---
 
-**"Te encontraré en el siguiente otoño"** es un relato de ciencia ficción cyberpunk escrito por el autor chileno **Ignacio Galdames** (I.A. Galdames). Formando parte de la antología *[Corceles Rojos](/libros/corceles_rojos.html)*, Un nostálgico relato costumbrista ambientado bajo las megatorres que bloquean el sol, donde el pasado choca con el holograma del presente.
+### Sinopsis
 
-### Sinopsis y Temáticas
+Un vendedor de comida recorre una ciudad de megatorres mientras conserva la esperanza de reencontrarse con alguien ligado a su pasado. La rutina y los cambios de la urbe se entrelazan con sus recuerdos y expectativas.
 
-Los temas centrales de esta obra exploran los rincones más oscuros del **cyberpunk latinoamericano**:
-- **Costumbrismo Cyberpunk**: La supervivencia de los vendedores de comida tradicional frente al consumismo masivo.
-- **Megapasos Urbanos**: Arquitectura brutalista (megatorres) que oculta la naturaleza y el sol de los barrios bajos.
-- **Espectáculo y Realidad**: Hologramas gigantes conviviendo con la melancolía de un comerciante que espera un amor perdido.
+### Temáticas
 
-A través de **"Te encontraré en el siguiente otoño"**, Ignacio Galdames consolida su visión literaria, fusionando los tropos clásicos del cyberpunk con problemáticas sociales y culturales propias de Chile y Latinoamérica.
+El cuento trata la memoria, la espera, la vida cotidiana en una ciudad hipertecnológica y la persistencia de los afectos.
