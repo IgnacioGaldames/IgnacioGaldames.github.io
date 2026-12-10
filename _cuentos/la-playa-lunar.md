@@ -4,6 +4,7 @@ title: la playa lunar (versión ojo de uk)
 nombreItem: la playa lunar
 tipoItem: Ficción Corta
 en_libros: [corceles_azules]
+book_version_slug: azules-la-playa-lunar
 
 nombreEditorial: El ojo de Uk
 nombreSello:
@@ -20,7 +21,7 @@ isbn13:
 alto:
 ancho:
 peso:
-urlItem: https://elojodeuk.com/2023/11/30/la-playa-lunar/
+urlItem:
 urlGoodreads:
 urlTerceraFundacion:
 urlAmazon:

@@ -3,7 +3,7 @@
   {% capture categoria_ficcion %}{% include categoria-ficcion.html palabras=book.palabras %}{% endcapture %}
   {% assign categoria_ficcion = categoria_ficcion | strip %}
   {% assign categoria_ficcion_data = site.data.categorias_ficcion.rangos | where: "clave", categoria_ficcion | first %}
-  <h6 class="mb-1">Clasificación por extensión: <span class="fw-bold">{% if categoria_ficcion_data %}{{ categoria_ficcion_data.etiqueta }}{% else %}Extensión no registrada{% endif %}</span></h6>
+  <h6 class="mb-1">Clasificación por extensión{% if book.edicion_libro %} (aprox.){% endif %}: <span class="fw-bold">{% if categoria_ficcion_data %}{{ categoria_ficcion_data.etiqueta }}{% else %}Extensión no registrada{% endif %}</span></h6>
   {% elsif book.tipoItem %}
   <h6 class="mb-1">Tipo: <span class="fw-bold">{{ book.tipoItem }}</span></h6>
   {% endif %}
@@ -32,7 +32,11 @@
   <h6 class="mb-1">ISBN13: <span class="fw-bold">{{ book.isbn13 }}</span></h6>
   {% endif %}
   {% if book.palabras %}
+    {% if book.edicion_libro %}
+  <h6 class="mb-1">Palabras (recuento aproximado del PDF): <span class="fw-bold">{{ book.palabras }}</span></h6>
+    {% else %}
   <h6 class="mb-1">Palabras: <span class="fw-bold">{{ book.palabras }}</span></h6>
+    {% endif %}
   {% endif %}
   {% if book.paginas %}
   <h6 class="mb-1">Páginas: <span class="fw-bold">{{ book.paginas }}</span></h6>

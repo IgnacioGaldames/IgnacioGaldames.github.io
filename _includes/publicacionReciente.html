@@ -27,7 +27,7 @@
           {% assign urlPublicacion = publicacion.url | relative_url %}
           {% assign esUrlExterna = false %}
         {% elsif publicacion.layout == "cuento" %}
-          {% unless sello contains "speedwagon media works" %}
+          {% unless sello contains "speedwagon media works" or publicacion.mostrar_en_cuentos == false %}
             {% assign esPublicacionVerificable = true %}
             {% assign tipoPublicacion = "CUENTO" %}
             {% if publicacion.urlItem contains "://" %}

@@ -3,21 +3,25 @@ layout: cuento
 title: Señor Cetáceo
 nombreItem: Señor Cetáceo
 tipoItem: Ficción Corta
-palabras:
+permalink: /libros/corceles-rojos/senor-cetaceo/
+edicion_libro: true
+mostrar_en_cuentos: false
 en_libros: [corceles_rojos]
+orden_en_libro: 3
 nombreEditorial: Speedwagon Media Works
 fechaPublicacion: 2025/07/09
+palabras: 3056
 urlItem: 
 itemDestacado: false
+descripcionItem: Tras una separación familiar, un padre busca sostener una vida compartida mediante recuerdos y compañía artificial.
+seo_description: Un padre intenta mantener el vínculo con su familia tras una separación, entre recuerdos alterados y una mascota artificial.
+keywords: [ciencia ficción, memoria, familia, separación, inteligencia artificial]
 ---
 
-**"Señor Cetáceo"** es un relato de ciencia ficción cyberpunk escrito por el autor chileno **Ignacio Galdames** (I.A. Galdames). Formando parte de la antología *[Corceles Rojos](/libros/corceles_rojos.html)*, Un perturbador drama doméstico sobre implantes de memoria falsos y mascotas artificiales tras la disolución de una familia.
+### Sinopsis
 
-### Sinopsis y Temáticas
+Después de una ruptura familiar, un hombre intenta reconstruir la vida cotidiana y los recuerdos que compartía con sus seres queridos. La tecnología le ofrece sustitutos, pero no puede devolverle la relación perdida.
 
-Los temas centrales de esta obra exploran los rincones más oscuros del **cyberpunk latinoamericano**:
-- **Falsos Recuerdos**: La manipulación de la memoria familiar para sobrellevar el divorcio y el trauma.
-- **Mascotas Sintéticas**: La sustitución de la vida orgánica por réplicas de diseño para intentar mantener la normalidad.
-- **Alienación Familiar**: La incapacidad de conectar cuando las realidades de cada individuo han sido alteradas tecnológicamente.
+### Temáticas
 
-A través de **"Señor Cetáceo"**, Ignacio Galdames consolida su visión literaria, fusionando los tropos clásicos del cyberpunk con problemáticas sociales y culturales propias de Chile y Latinoamérica.
+El relato explora la separación, la memoria intervenida, la crianza y los límites de las tecnologías diseñadas para reemplazar los vínculos humanos.

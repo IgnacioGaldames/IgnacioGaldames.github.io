@@ -3,21 +3,25 @@ layout: cuento
 title: Tritón
 nombreItem: Tritón
 tipoItem: Ficción Corta
-palabras:
+permalink: /libros/corceles-rojos/triton/
+edicion_libro: true
+mostrar_en_cuentos: false
 en_libros: [corceles_rojos]
+orden_en_libro: 4
 nombreEditorial: Speedwagon Media Works
 fechaPublicacion: 2025/07/09
+palabras: 1747
 urlItem: 
 itemDestacado: false
+descripcionItem: Una figura posthumana recorre un paisaje transformado donde la naturaleza se apropia de los restos de la civilización.
+seo_description: En un paisaje postapocalíptico, una presencia posthumana y la naturaleza mutada conviven entre los restos de la tecnología.
+keywords: [ciencia ficción, posthumanismo, ecología, naturaleza, ruinas]
 ---
 
-**"Tritón"** es un relato de ciencia ficción cyberpunk escrito por el autor chileno **Ignacio Galdames** (I.A. Galdames). Formando parte de la antología *[Corceles Rojos](/libros/corceles_rojos.html)*, Una extraña y poética visión posthumana donde la naturaleza mutada recupera la tecnología y la carne.
+### Sinopsis
 
-### Sinopsis y Temáticas
+En un mundo transformado por el colapso, una figura vinculada a la tecnología y a la carne atraviesa un paisaje donde la naturaleza ha cambiado junto con las formas de vida que lo habitan.
 
-Los temas centrales de esta obra exploran los rincones más oscuros del **cyberpunk latinoamericano**:
-- **Post-Humanismo**: La simbiosis final entre la carne muerta, la tecnología abandonada y el regreso de la naturaleza.
-- **Weird Fiction**: Danzas surrealistas y ritos paganos en paisajes post-apocalípticos de arenas rojas y zorros mutantes.
-- **Ecología Oscura**: La adaptación de la flora y fauna a un entorno destruido por la humanidad.
+### Temáticas
 
-A través de **"Tritón"**, Ignacio Galdames consolida su visión literaria, fusionando los tropos clásicos del cyberpunk con problemáticas sociales y culturales propias de Chile y Latinoamérica.
+El cuento combina imágenes posthumanas con una reflexión sobre la persistencia de la naturaleza y las consecuencias de la transformación tecnológica del entorno.

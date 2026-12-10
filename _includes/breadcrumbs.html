@@ -2,6 +2,10 @@
   {% assign breadcrumb_parts = page.url | remove_first: "/" | split: "/" | reject: "" %}
   {% assign breadcrumb_path = "" %}
   {% assign breadcrumb_position = 1 %}
+  {% assign breadcrumb_book = nil %}
+  {% if page.edicion_libro and page.en_libros %}
+    {% assign breadcrumb_book = site.libros | where: "slug", page.en_libros.first | first %}
+  {% endif %}
   <nav aria-label="Migas de pan" class="py-2">
     <ol class="breadcrumb mb-0" itemscope itemtype="https://schema.org/BreadcrumbList">
       <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
@@ -19,6 +23,12 @@
             <meta itemprop="item" content="{{ page.url | absolute_url }}">
             <meta itemprop="position" content="{{ breadcrumb_position }}">
           </li>
+        {% elsif breadcrumb_book and forloop.index == 2 %}
+          <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+            <a href="{{ breadcrumb_book.url | relative_url }}" itemprop="item"><span itemprop="name">{{ breadcrumb_book.nombreItem | escape }}</span></a>
+            <meta itemprop="position" content="{{ breadcrumb_position }}">
+          </li>
+          {% assign breadcrumb_position = breadcrumb_position | plus: 1 %}
         {% elsif breadcrumb_page %}
           <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
             <a href="{{ breadcrumb_path | relative_url }}" itemprop="item"><span itemprop="name">{{ breadcrumb_page.title | default: segment | escape }}</span></a>
@@ -43,6 +53,10 @@
         {% assign breadcrumb_parts = page.url | remove_first: "/" | split: "/" | reject: "" %}
         {% assign breadcrumb_path = "" %}
         {% assign breadcrumb_position = 1 %}
+        {% assign breadcrumb_book = nil %}
+        {% if page.edicion_libro and page.en_libros %}
+          {% assign breadcrumb_book = site.libros | where: "slug", page.en_libros.first | first %}
+        {% endif %}
         {% for segment in breadcrumb_parts %}
           {% assign breadcrumb_path = breadcrumb_path | append: "/" | append: segment | append: "/" %}
           {% assign breadcrumb_page = site.pages | where: "url", breadcrumb_path | first %}
@@ -54,6 +68,14 @@
               "name": {{ breadcrumb_label | jsonify }},
               "item": "{{ page.url | absolute_url }}"
             }
+          {% elsif breadcrumb_book and forloop.index == 2 %}
+            ,{
+              "@type": "ListItem",
+              "position": {{ breadcrumb_position | plus: 1 }},
+              "name": {{ breadcrumb_book.nombreItem | jsonify }},
+              "item": "{{ breadcrumb_book.url | absolute_url }}"
+            }
+            {% assign breadcrumb_position = breadcrumb_position | plus: 1 %}
           {% elsif breadcrumb_page %}
             ,{
               "@type": "ListItem",

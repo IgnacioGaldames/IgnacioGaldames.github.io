@@ -4,6 +4,7 @@ title: mi sueño de una serpiente mítica (versión Axxioma)
 nombreItem: mi sueño de una serpiente mítica
 tipoItem: Ficción Corta
 en_libros: [corceles_azules]
+book_version_slug: azules-mi-sueno-de-una-serpiente-mitica
 
 nombreEditorial: El Axioma Revista
 nombreSello:
